@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Pre-Security Path – Full Keywords & Key Concepts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; margin: 0; padding: 2rem 1rem 4rem; background: #060b14; color: #e2e8f0; }
+    main { max-width: 1050px; margin: 0 auto; background: rgba(15, 23, 42, 0.96); padding: 2rem 2.5rem; box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35); border: 1px solid rgba(148, 163, 184, 0.14); border-radius: 18px; }
+    h1, h2, h3 { color: #f8fafc; margin-top: 1.6rem; }
+    h1 { margin-top: 0; font-size: 2rem; }
+    h2 { border-bottom: 2px solid rgba(148, 163, 184, 0.18); padding-bottom: 0.25rem; }
+    h3 { margin-bottom: 0.4rem; margin-top: 0.4rem; font-size: larger; color: #7dd3fc;}
+    p { margin: 0.4rem 0 0.6rem; color: #cbd5e1; }
+    .module { margin-top: 2rem; }
+    .module-header { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: #94a3b8; margin-bottom: 0.3rem; }
+    .room { margin-top: 1.2rem; padding: 1rem 1.1rem 1rem; border-left: 3px solid rgba(56, 189, 248, 0.35); background: rgba(15, 23, 42, 0.78); border-radius: 10px; }
+    .room-title { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; }
+    .room-pill { font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(56, 189, 248, 0.16); color: #7dd3fc; white-space: nowrap; }
+    .section-label { font-weight: 600; margin-top: 0.4rem; color: #cbd5e1; }
+    ul { margin: 0.3rem 0 0.4rem 1.3rem; padding: 0; }
+    li { margin: 0.15rem 0; }
+    .topic { font-weight: 600; }
+    .keyword { font-weight: 600; }
+    .tagline { color: #94a3b8; font-size: 0.95rem; margin-bottom: 0.4rem; }
+    code { background: rgba(148, 163, 184, 0.12); padding: 0.12rem 0.28rem; border-radius: 0.35rem; color: #e2e8f0; }
+    .top-link { font-size: 0.8rem; text-align: right; margin-top: 0.2rem; }
+    .top-link a { color: #7dd3fc; text-decoration: none; }
+    .top-link a:hover { text-decoration: underline; }
+    .meta { font-size: 0.85rem; color: #94a3b8; margin-bottom: 0.6rem; }
+    .intro-box { padding: 0.9rem 1rem; background: rgba(56, 189, 248, 0.08); border-radius: 10px; border: 1px solid rgba(56, 189, 248, 0.2); margin-bottom: 1rem; }
+    @media (max-width: 720px) {
+      main { padding: 1.4rem 1.1rem 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="top">Pre-Security Path – Full Keywords & Key Concepts</h1>
+
+    <div class="intro-box">
+      <p>Before starting a room, skim the <strong>Keywords to know</strong> for that room so unfamiliar terms are clear. While or after doing the room, use the <strong>Key ideas from the room</strong> as a checklist to confirm you understand the core concepts.</p>
+    </div>
+
+    <!-- Module 1 -->
+    <section class="module" id="module-1">
+      <div class="module-header">Module 1</div>
+      <h2>Introduction to Cyber Security</h2>
+      <p class="tagline">What cyber security is, how attackers and defenders think, and where you can fit in as a career.</p>
+
+      <div class="room" id="room-intro-cyber">
+        <div class="room-title">
+          <h3>Introduction to Cyber Security</h3>
+          <span class="room-pill">Foundations</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Build a high-level picture of the cyber security field, why it exists, and the kinds of risks it tries to reduce.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Asset:</span> Anything valuable that needs protection (data, systems, accounts, money, reputation).</li>
+          <li><span class="keyword">Vulnerability:</span> A weakness in a system, process, or person that an attacker could exploit.</li>
+          <li><span class="keyword">Threat:</span> Something that can cause harm by exploiting a vulnerability (malware, insider, natural disaster).</li>
+          <li><span class="keyword">Risk:</span> Combination of how likely a threat is and how serious the impact would be.</li>
+          <li><span class="keyword">Attack surface:</span> All the possible ways an attacker can interact with your systems.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">What cyber security protects:</span> Protecting confidentiality, integrity, and availability of data and systems across personal, corporate, and critical infrastructure contexts.</li>
+          <li><span class="topic">Threats and threat actors:</span> Malware, phishing, social engineering, and attackers such as cybercriminals, insiders, hacktivists, and nation states.</li>
+          <li><span class="topic">Attack surface:</span> Operating systems, web apps, networks, misconfigurations, and human weaknesses all contribute to the attack surface.</li>
+          <li><span class="topic">Offensive vs defensive security:</span> Offence focuses on finding and exploiting weaknesses; defence focuses on monitoring, hardening, and incident response.</li>
+          <li><span class="topic">Ethics and legality:</span> Importance of authorization, scope, and rules of engagement in ethical hacking; illegality of attacking systems you do not own or have permission to test.</li>
+          <li><span class="topic">High-level workflow:</span> Typical lifecycle of an attack and response: reconnaissance, initial access, privilege escalation, persistence, detection, containment, eradication, and recovery.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-offsec-intro">
+        <div class="room-title">
+          <h3>Offensive Security Intro</h3>
+          <span class="room-pill">Red team mindset</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> See how ethical hackers think and get a first feel for identifying and exploiting weaknesses in a safe lab.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Reconnaissance (recon):</span> Collecting information about a target (domains, IPs, technologies) before active attacks.</li>
+          <li><span class="keyword">Enumeration:</span> Systematically listing services, users, directories, or other details on a target.</li>
+          <li><span class="keyword">Exploit:</span> A specific technique or piece of code that takes advantage of a vulnerability.</li>
+          <li><span class="keyword">Privilege escalation:</span> Moving from low-level access (normal user) to higher-level access (admin/root).</li>
+          <li><span class="keyword">Proof of concept (PoC):</span> A safe demonstration that a vulnerability is real and exploitable.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Attacker mindset:</span> Thinking in terms of impact, weakest links, and chaining small issues into serious compromise.</li>
+          <li><span class="topic">Vulnerabilities and exploits:</span> A vulnerability is a weakness; an exploit is the method or code that takes advantage of that weakness.</li>
+          <li><span class="topic">Reconnaissance:</span> Enumerating web pages, directories, and parameters to discover hidden functionality.</li>
+          <li><span class="topic">Common web issues:</span> Insecure direct object references, weak access control, predictable URLs, default credentials, and missing input validation.</li>
+          <li><span class="topic">Proof-of-concept exploitation:</span> Demonstrating impact safely (e.g., retrieving sensitive data or gaining restricted access) without damaging systems.</li>
+          <li><span class="topic">Reporting and value:</span> Communicating findings to improve security: clear description, impact, reproduction steps, and remediation suggestions.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-defsec-intro">
+        <div class="room-title">
+          <h3>Defensive Security Intro</h3>
+          <span class="room-pill">Blue team mindset</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand what defenders do daily: monitoring, detection, incident response, and improving security over time.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Log:</span> A recorded event or message generated by systems, applications, or security tools.</li>
+          <li><span class="keyword">Alert:</span> A notification, usually from a security tool, that something suspicious may have happened.</li>
+          <li><span class="keyword">SIEM:</span> Security Information and Event Management platform that collects and correlates logs from many sources.</li>
+          <li><span class="keyword">Incident:</span> A confirmed or strongly suspected security event that requires investigation and response.</li>
+          <li><span class="keyword">Defense-in-depth:</span> Using multiple security layers so that if one fails, others still protect the system.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Defense-in-depth:</span> Using multiple layers of controls (firewalls, IDS/IPS, endpoint protection, authentication, and segmentation) to limit attacker options.</li>
+          <li><span class="topic">Logging and monitoring:</span> Collecting logs from systems, applications, and network devices; identifying suspicious patterns and anomalies.</li>
+          <li><span class="topic">Security tools:</span> Firewalls, intrusion detection/prevention systems, anti-malware, EDR/endpoint security, and SIEM platforms.</li>
+          <li><span class="topic">Incident response lifecycle:</span> Preparation, detection and analysis, containment, eradication, recovery, and post-incident lessons learned.</li>
+          <li><span class="topic">Digital forensics basics:</span> Preserving evidence, examining file systems and memory, and reconstructing attacker activity from artefacts.</li>
+          <li><span class="topic">Reducing risk:</span> Patch management, asset inventory, secure configuration, and user awareness training as core defensive practices.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-careers-cyber">
+        <div class="room-title">
+          <h3>Careers in Cyber</h3>
+          <span class="room-pill">Career paths</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Get an overview of common cyber security roles and what skills they need.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SOC:</span> Security Operations Center – a team that monitors and responds to security events.</li>
+          <li><span class="keyword">Penetration tester:</span> A professional ethical hacker who simulates attacks under an agreed scope.</li>
+          <li><span class="keyword">GRC:</span> Governance, Risk, and Compliance – roles focused on policies, standards, and risk management.</li>
+          <li><span class="keyword">Blue team / red team:</span> Blue = defenders; red = attackers in an organisation’s security exercises.</li>
+          <li><span class="keyword">Roadmap:</span> A suggested learning path that builds skills step by step.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Offensive roles:</span> Penetration tester, red teamer, application security engineer, bug bounty hunter.</li>
+          <li><span class="topic">Defensive roles:</span> SOC analyst, blue teamer, incident responder, threat hunter, security engineer.</li>
+          <li><span class="topic">Governance & management:</span> Security analyst (GRC), risk manager, compliance specialist, security architect, CISO track.</li>
+          <li><span class="topic">Skill foundations:</span> Networking, operating systems (Linux/Windows), scripting, cloud fundamentals, and security basics as shared prerequisites.</li>
+          <li><span class="topic">Learning roadmaps:</span> Moving from fundamentals (Pre-Security) into more specialised paths like SOC, penetration testing, or web security.</li>
+          <li><span class="topic">Portfolio & proof of skill:</span> Using CTFs, room completions, labs, GitHub projects, and writeups to demonstrate capability.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 2 -->
+    <section class="module" id="module-2">
+      <div class="module-header">Module 2</div>
+      <h2>Network Fundamentals</h2>
+      <p class="tagline">How devices talk to each other, from home Wi‑Fi up to the internet.</p>
+
+      <div class="room" id="room-what-is-networking">
+        <div class="room-title">
+          <h3>What is Networking?</h3>
+          <span class="room-pill">Conceptual basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand what a network is and the basic pieces that make the internet work.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Network:</span> A group of devices connected so they can share data and resources.</li>
+          <li><span class="keyword">IP address:</span> A logical address that identifies a device on a network (for example, 192.168.1.10).</li>
+          <li><span class="keyword">MAC address:</span> A hardware address burned into a network card, used on the local network segment.</li>
+          <li><span class="keyword">Port:</span> A number that identifies a specific service on a device, like 80 for HTTP or 22 for SSH.</li>
+          <li><span class="keyword">Protocol:</span> An agreed set of rules for communication (HTTP, DNS, TCP, etc.).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Definition of a network:</span> Two or more devices connected to share data and resources, from home Wi‑Fi to the global internet.</li>
+          <li><span class="topic">Private vs public networks:</span> Private (home/corporate) networks vs the public internet, and how they interconnect through routers.</li>
+          <li><span class="topic">IP addresses:</span> Logical addresses that identify devices on a network (IPv4 vs IPv6, public vs private ranges).</li>
+          <li><span class="topic">MAC addresses:</span> Hardware identifiers burned into network interfaces, used on local segments for delivery.</li>
+          <li><span class="topic">Ports and services:</span> Port numbers (e.g., 80, 443, 22) identifying specific services running on a host.</li>
+          <li><span class="topic">Basic tools:</span> Using <code>ping</code> and similar utilities to test connectivity and latency between devices.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-intro-lan">
+        <div class="room-title">
+          <h3>Intro to LAN</h3>
+          <span class="room-pill">Local networks</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how local networks (home, office) are arranged and how traffic moves inside them.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">LAN:</span> Local Area Network – typically a small geographic area such as a home or office.</li>
+          <li><span class="keyword">Switch:</span> Device that forwards frames between devices on the same LAN using MAC addresses.</li>
+          <li><span class="keyword">Router:</span> Device that connects different networks and forwards packets based on IP addresses.</li>
+          <li><span class="keyword">SSID:</span> The name of a Wi‑Fi network that devices see when they scan for wireless networks.</li>
+          <li><span class="keyword">Subnet:</span> A logical segment of a network, created using a subnet mask.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">LAN vs WAN:</span> Local area networks (home, office) vs wide area networks (connecting sites or ISPs).</li>
+          <li><span class="topic">Network topologies:</span> Common logical and physical layouts such as star, bus, and mesh.</li>
+          <li><span class="topic">Switches and hubs:</span> How switches forward frames using MAC tables vs legacy hubs broadcasting to all ports.</li>
+          <li><span class="topic">Routers and gateways:</span> Devices that connect separate networks, route traffic, and implement NAT and basic firewalling.</li>
+          <li><span class="topic">Wireless basics:</span> Access points, SSIDs, Wi‑Fi encryption (WPA2/WPA3), and why secure Wi‑Fi configuration matters.</li>
+          <li><span class="topic">Subnets:</span> Splitting networks into logical segments using subnet masks to manage size, performance, and security.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-osi-model">
+        <div class="room-title">
+          <h3>OSI Model</h3>
+          <span class="room-pill">Layered view</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use the seven-layer OSI model to reason about where protocols and problems sit.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">OSI model:</span> A conceptual model with seven layers used to describe how networking works.</li>
+          <li><span class="keyword">Encapsulation:</span> Wrapping data with headers/trailers as it moves down the layers.</li>
+          <li><span class="keyword">Layer 3 (Network):</span> Layer where IP addressing and routing happen.</li>
+          <li><span class="keyword">Layer 4 (Transport):</span> Layer where TCP/UDP handle ports and reliability.</li>
+          <li><span class="keyword">Layer 7 (Application):</span> Layer where user-facing protocols like HTTP or DNS live.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Seven OSI layers:</span> Physical, Data Link, Network, Transport, Session, Presentation, and Application.</li>
+          <li><span class="topic">Protocol mapping:</span> Examples like Ethernet/Wi‑Fi (Layers 1–2), IP (Layer 3), TCP/UDP (Layer 4), and HTTP/DNS (Layer 7).</li>
+          <li><span class="topic">Encapsulation:</span> How data is wrapped in headers/trailers as it moves down the stack, and unwrapped on receipt.</li>
+          <li><span class="topic">Where security lives:</span> Firewalls and routers (Layers 3–4), TLS at the Presentation/Application layer, endpoint security on hosts.</li>
+          <li><span class="topic">Troubleshooting with layers:</span> Using the model to isolate issues (e.g., physical link vs IP addressing vs application errors).</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-packets-frames">
+        <div class="room-title">
+          <h3>Packets & Frames</h3>
+          <span class="room-pill">Data units</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how data is packaged into frames and packets and moved with TCP/UDP.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Frame:</span> Data unit on the Data Link layer, with MAC addresses and error checking.</li>
+          <li><span class="keyword">Packet:</span> Data unit on the Network layer, with IP addresses.</li>
+          <li><span class="keyword">TCP:</span> Transmission Control Protocol – reliable, connection-oriented transport.</li>
+          <li><span class="keyword">UDP:</span> User Datagram Protocol – faster, connectionless transport without reliability guarantees.</li>
+          <li><span class="keyword">Three-way handshake:</span> SYN, SYN-ACK, ACK sequence used to set up a TCP connection.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Frames vs packets:</span> Frames are Data Link layer units with MAC addresses; packets are Network layer units with IP addresses.</li>
+          <li><span class="topic">TCP vs UDP:</span> Reliable, connection-oriented TCP (three-way handshake, acknowledgements) vs faster, connectionless UDP.</li>
+          <li><span class="topic">Three-way handshake:</span> SYN, SYN‑ACK, ACK sequence used to establish TCP connections.</li>
+          <li><span class="topic">Ports and multiplexing:</span> How TCP/UDP ports allow multiple applications to share a single IP address.</li>
+          <li><span class="topic">Basic packet analysis:</span> Viewing packet captures in tools like Wireshark to inspect headers and payloads.</li>
+          <li><span class="topic">Security implications:</span> How attackers abuse ports and protocols (e.g., scanning, spoofing, basic denial of service).</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-extending-network">
+        <div class="room-title">
+          <h3>Extending Your Network</h3>
+          <span class="room-pill">Scaling up</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how networks scale and stay secure using routing, NAT, VPNs, and segmentation.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Routing:</span> The process of choosing paths through networks so packets reach their destination.</li>
+          <li><span class="keyword">NAT:</span> Network Address Translation – lets many private hosts share one public IP address.</li>
+          <li><span class="keyword">VPN:</span> Virtual Private Network – an encrypted tunnel across an untrusted network like the internet.</li>
+          <li><span class="keyword">DMZ:</span> Demilitarised Zone – network segment that exposes services to the internet while isolating internal systems.</li>
+          <li><span class="keyword">Segmentation:</span> Splitting a network into smaller zones to limit the spread of attacks.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Routing between networks:</span> How routers pass packets between subnets and toward the wider internet.</li>
+          <li><span class="topic">NAT and PAT:</span> Network Address Translation and Port Address Translation to allow many private devices to share a public IP.</li>
+          <li><span class="topic">DMZ and perimeter:</span> Exposing public-facing services (web, mail) in a demilitarised zone to reduce internal risk.</li>
+          <li><span class="topic">Network segmentation:</span> Separating user, server, and management networks with VLANs and firewalls to limit lateral movement.</li>
+          <li><span class="topic">VPN basics:</span> Encrypted tunnels that allow remote users or sites to connect securely to private networks over the internet.</li>
+          <li><span class="topic">Scale and resilience:</span> Redundancy, load balancing, and monitoring to keep large networks reliable.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 3 -->
+    <section class="module" id="module-3">
+      <div class="module-header">Module 3</div>
+      <h2>How the Web Works</h2>
+      <p class="tagline">How DNS and HTTP work together with browsers and servers to deliver websites.</p>
+
+      <div class="room" id="room-dns-detail">
+        <div class="room-title">
+          <h3>DNS in Detail</h3>
+          <span class="room-pill">Name resolution</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how the Domain Name System translates human-readable domain names into IP addresses and how that process can be abused.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">DNS:</span> Domain Name System – the internet’s phonebook that maps domain names to IP addresses.</li>
+          <li><span class="keyword">Record:</span> An entry in DNS (A, AAAA, CNAME, MX, TXT, etc.) that stores information about a name.</li>
+          <li><span class="keyword">Resolver:</span> A DNS server that receives your query and finds the answer by asking other DNS servers.</li>
+          <li><span class="keyword">Authoritative server:</span> A DNS server that holds the official records for a specific domain.</li>
+          <li><span class="keyword">TTL:</span> Time To Live – how long a DNS answer can be cached before it must be refreshed.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Purpose of DNS:</span> DNS maps names like <code>tryhackme.com</code> to IP addresses so users do not have to remember numbers.</li>
+          <li><span class="topic">Domain hierarchy:</span> Structure of domains (TLD, second-level domain, subdomains) and the role of TLDs such as <code>.com</code> or <code>.in</code>.</li>
+          <li><span class="topic">DNS record types:</span> A/AAAA (IP addresses), CNAME (aliases), MX (mail), TXT (misc data), and others.</li>
+          <li><span class="topic">DNS servers:</span> Recursive resolvers, root servers, TLD servers, and authoritative name servers working together to answer queries.</li>
+          <li><span class="topic">Caching and TTL:</span> Time To Live values controlling how long DNS answers are cached to reduce lookups and latency.</li>
+          <li><span class="topic">Security considerations:</span> DNS spoofing/poisoning, DNS over HTTPS (DoH), and how attackers hide or redirect malicious infrastructure.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-http-detail">
+        <div class="room-title">
+          <h3>HTTP in Detail</h3>
+          <span class="room-pill">Web protocol</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how HTTP requests and responses work, including methods, status codes, and headers.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">HTTP:</span> Hypertext Transfer Protocol – the application-layer protocol used for the web.</li>
+          <li><span class="keyword">Method:</span> Verb that tells the server what action to perform (GET, POST, PUT, DELETE, etc.).</li>
+          <li><span class="keyword">Status code:</span> Three-digit code in the response that indicates success or error (200, 404, 500, etc.).</li>
+          <li><span class="keyword">Header:</span> Key–value pair that carries metadata like cookies, content type, and user agent.</li>
+          <li><span class="keyword">HTTPS:</span> HTTP running over TLS, providing encryption and integrity protection.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Client–server model:</span> Browsers send HTTP requests; web servers respond with resources (HTML, CSS, JavaScript, JSON, files).</li>
+          <li><span class="topic">HTTP methods:</span> Common methods like GET, POST, PUT, DELETE, and how they indicate the action being requested.</li>
+          <li><span class="topic">Status codes:</span> Response classes such as 2xx (success), 3xx (redirection), 4xx (client error), and 5xx (server error).</li>
+          <li><span class="topic">Headers and body:</span> Request/response headers carrying metadata (cookies, content type, user agent) and optional message bodies.</li>
+          <li><span class="topic">HTTP vs HTTPS:</span> HTTPS wraps HTTP in TLS for encryption, integrity, and authentication via certificates.</li>
+          <li><span class="topic">Security implications:</span> How attackers abuse HTTP parameters, cookies, and headers for injection, session hijacking, and other attacks.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-how-websites-work">
+        <div class="room-title">
+          <h3>How Websites Work</h3>
+          <span class="room-pill">Front-end & back-end</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> See how front-end code in the browser and back-end code on the server combine to deliver dynamic web applications.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Front end:</span> The part of a web app that runs in the browser (HTML, CSS, JavaScript).</li>
+          <li><span class="keyword">Back end:</span> Server-side code that handles logic, authentication, and database access.</li>
+          <li><span class="keyword">DOM:</span> Document Object Model – a structured representation of the page that JavaScript can manipulate.</li>
+          <li><span class="keyword">Static content:</span> Files that are the same for every visitor (e.g., a fixed HTML page).</li>
+          <li><span class="keyword">Dynamic content:</span> Content generated on the fly based on user input or stored data.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Request/response cycle:</span> Browser sends a request, server processes it (often with database access), then sends back a response.</li>
+          <li><span class="topic">Front end:</span> HTML for structure, CSS for styling, JavaScript for interactivity and dynamic behaviour in the browser.</li>
+          <li><span class="topic">Back end:</span> Server-side logic (e.g., Node, Python, PHP, Java) handling authentication, business rules, and database queries.</li>
+          <li><span class="topic">Static vs dynamic content:</span> Simple static pages vs dynamic pages generated based on user input and stored data.</li>
+          <li><span class="topic">Viewing source and DOM:</span> Using browser dev tools to inspect HTML, CSS, and JavaScript, and to understand the DOM.</li>
+          <li><span class="topic">Basic web vulnerabilities:</span> Concepts like sensitive data in source, poor input validation, and simple HTML injection to demonstrate risk.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-putting-together">
+        <div class="room-title">
+          <h3>Putting it all together</h3>
+          <span class="room-pill">End-to-end journey</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Connect DNS, HTTP, and web infrastructure into an end-to-end view of what happens when you visit a website.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">CDN:</span> Content Delivery Network – servers distributed worldwide that cache and serve content closer to users.</li>
+          <li><span class="keyword">Reverse proxy:</span> A server that sits in front of web servers and forwards client requests to them.</li>
+          <li><span class="keyword">Load balancer:</span> Device or software that distributes traffic across multiple servers.</li>
+          <li><span class="keyword">WAF:</span> Web Application Firewall – filters and monitors HTTP traffic to and from a web application.</li>
+          <li><span class="keyword">Latency:</span> Time it takes for data to travel between client and server.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Full web request path:</span> From typing a URL to DNS resolution, TCP connection, HTTP request, server processing, and response.</li>
+          <li><span class="topic">Infrastructure components:</span> Load balancers, reverse proxies, web servers, application servers, databases, and CDNs.</li>
+          <li><span class="topic">Web security controls:</span> TLS, web application firewalls (WAFs), rate limiting, and input validation as layers of defense.</li>
+          <li><span class="topic">Performance & caching:</span> Browser caching, CDN caching, and server-side caching to reduce latency and load.</li>
+          <li><span class="topic">Common failure points:</span> DNS misconfigurations, certificate issues, down backends, misrouted traffic, and how they manifest to users.</li>
+          <li><span class="topic">Attacker view:</span> Where in the chain attackers insert themselves (DNS hijacking, HTTP tampering, web-server and app exploits).</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 4 -->
+    <section class="module" id="module-4">
+      <div class="module-header">Module 4</div>
+      <h2>Computer Fundamentals</h2>
+      <p class="tagline">What is inside a computer, types of systems, and how they scale up to the cloud.</p>
+
+      <div class="room" id="room-inside-computer">
+        <div class="room-title">
+          <h3>Inside a Computer System</h3>
+          <span class="room-pill">Hardware basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn the core components that make up a computer and how they work together.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">CPU:</span> Central Processing Unit – the "brain" that executes instructions.</li>
+          <li><span class="keyword">RAM:</span> Random Access Memory – fast, temporary storage used while programs run.</li>
+          <li><span class="keyword">Storage (disk):</span> Long-term data storage (HDDs, SSDs) that persists when power is off.</li>
+          <li><span class="keyword">Motherboard:</span> Main circuit board connecting CPU, memory, and other components.</li>
+          <li><span class="keyword">BIOS/UEFI:</span> Firmware that initializes hardware and starts the operating system.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">CPU:</span> Central Processing Unit as the brain running instructions; clock speed, cores, and instruction cycles.</li>
+          <li><span class="topic">Memory hierarchy:</span> Registers, cache, RAM, and disk storage, and why faster memory is smaller and more expensive.</li>
+          <li><span class="topic">Storage devices:</span> HDDs vs SSDs, how data is persisted, and why storage performance affects system speed.</li>
+          <li><span class="topic">Motherboard and buses:</span> How components interconnect through chipsets, buses, and expansion slots.</li>
+          <li><span class="topic">Firmware:</span> BIOS/UEFI responsibilities in hardware initialization and bootstrapping the operating system.</li>
+          <li><span class="topic">Peripherals and I/O:</span> Keyboards, mice, displays, network cards, and how the OS abstracts hardware differences.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-computer-types">
+        <div class="room-title">
+          <h3>Computer Types</h3>
+          <span class="room-pill">Form factors</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Recognise different classes of computers and where each is used.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Server:</span> Computer designed to provide services to many clients over a network.</li>
+          <li><span class="keyword">Workstation:</span> High-performance desktop built for resource-heavy tasks.</li>
+          <li><span class="keyword">Embedded device:</span> Special-purpose computer built into another device (router, camera, etc.).</li>
+          <li><span class="keyword">IoT device:</span> Internet of Things – small, networked devices like sensors and smart home gear.</li>
+          <li><span class="keyword">Mobile device:</span> Smartphones and tablets with constrained resources and batteries.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Desktops and laptops:</span> General-purpose client machines used by end users.</li>
+          <li><span class="topic">Servers:</span> Systems designed for reliability and concurrency, often headless and located in data centres.</li>
+          <li><span class="topic">Mobile devices:</span> Smartphones and tablets with constrained resources and battery-focused designs.</li>
+          <li><span class="topic">Embedded and IoT devices:</span> Special-purpose computers inside appliances, cameras, routers, and industrial systems.</li>
+          <li><span class="topic">Workstations and HPC:</span> High-performance systems for compute-heavy tasks (rendering, data science, simulations).</li>
+          <li><span class="topic">Security angles:</span> Different device types have different threat models, patch cycles, and management approaches.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-client-server-basics">
+        <div class="room-title">
+          <h3>Client-Server Basics</h3>
+          <span class="room-pill">Distributed systems</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand the client–server model that underpins most modern applications and services.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Client:</span> A program or device that initiates requests (browser, mobile app, etc.).</li>
+          <li><span class="keyword">Server:</span> A program or device that listens for incoming requests and responds.</li>
+          <li><span class="keyword">Request:</span> A message from client to server asking for data or an action.</li>
+          <li><span class="keyword">Response:</span> A message from server back to client with the data or result.</li>
+          <li><span class="keyword">State:</span> Information the server remembers about a client between requests (e.g., session data).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Roles:</span> Clients initiate requests; servers listen for and respond to those requests with data or actions.</li>
+          <li><span class="topic">Protocols:</span> Use of standardised protocols (HTTP, SMTP, SSH, etc.) so different systems can interoperate.</li>
+          <li><span class="topic">Stateful vs stateless:</span> Some protocols keep session state on the server; others treat each request independently.</li>
+          <li><span class="topic">Scaling servers:</span> Horizontal scaling (more servers) vs vertical scaling (more powerful servers) and load balancing.</li>
+          <li><span class="topic">Security considerations:</span> Authentication, authorization, and encryption of client–server communications.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-virtualisation-basics">
+        <div class="room-title">
+          <h3>Virtualisation Basics</h3>
+          <span class="room-pill">Many machines, one box</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how virtualisation lets one physical machine run many virtual machines (VMs).</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Hypervisor:</span> Software that creates and manages virtual machines on a host.</li>
+          <li><span class="keyword">Virtual machine (VM):</span> A software-emulated computer that runs its own OS on shared hardware.</li>
+          <li><span class="keyword">Snapshot:</span> Saved state of a VM at a point in time, so you can roll back later.</li>
+          <li><span class="keyword">Host:</span> Physical machine that runs one or more virtual machines.</li>
+          <li><span class="keyword">Guest:</span> The OS running inside a virtual machine.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Hypervisors:</span> Type 1 (bare metal) vs Type 2 (hosted) hypervisors and how they allocate hardware resources to VMs.</li>
+          <li><span class="topic">Virtual hardware:</span> Emulated CPUs, virtual disks, and virtual network interfaces presented to guest operating systems.</li>
+          <li><span class="topic">Snapshots and cloning:</span> Capturing VM state for rollback or duplication, useful in labs and incident response.</li>
+          <li><span class="topic">Isolation:</span> Security benefits and limits of isolating workloads inside separate VMs on the same host.</li>
+          <li><span class="topic">Containers vs VMs (high level):</span> Containers share the host OS kernel, making them lighter but with different isolation properties.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-cloud-fundamentals">
+        <div class="room-title">
+          <h3>Cloud Computing Fundamentals</h3>
+          <span class="room-pill">From data centre to cloud</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how virtualisation scales into cloud platforms and the main cloud service and deployment models.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">IaaS:</span> Infrastructure as a Service – renting virtual machines, storage, and networks.</li>
+          <li><span class="keyword">PaaS:</span> Platform as a Service – managed runtimes for deploying code without managing servers.</li>
+          <li><span class="keyword">SaaS:</span> Software as a Service – complete applications delivered over the internet.</li>
+          <li><span class="keyword">Public cloud:</span> Cloud infrastructure operated by a third-party provider and shared by many customers.</li>
+          <li><span class="keyword">Shared responsibility:</span> Split of security duties between cloud provider and customer.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Essential characteristics:</span> On-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service.</li>
+          <li><span class="topic">Service models:</span> IaaS (virtual machines), PaaS (managed runtimes), and SaaS (complete applications).</li>
+          <li><span class="topic">Deployment models:</span> Public, private, hybrid, and multi-cloud, and why organisations mix them.</li>
+          <li><span class="topic">Shared responsibility:</span> Provider secures the underlying cloud; customers must secure their applications, data, and configuration.</li>
+          <li><span class="topic">Cloud security basics:</span> Identity and access management, network security groups, encryption, and configuration hardening.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 5 -->
+    <section class="module" id="module-5">
+      <div class="module-header">Module 5</div>
+      <h2>Operating Systems Basics</h2>
+      <p class="tagline">What operating systems do and how to work with Windows and Linux using GUI and command line.</p>
+
+      <div class="room" id="room-os-intro">
+        <div class="room-title">
+          <h3>Operating Systems: Introduction</h3>
+          <span class="room-pill">OS concepts</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand an operating system’s core responsibilities and major components.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Kernel:</span> Core of the OS that manages hardware, memory, and processes.</li>
+          <li><span class="keyword">Process:</span> A running instance of a program.</li>
+          <li><span class="keyword">Thread:</span> A smaller unit of execution inside a process.</li>
+          <li><span class="keyword">File system:</span> Structure used by the OS to organise and manage files.</li>
+          <li><span class="keyword">Driver:</span> OS component that allows communication with a specific hardware device.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Role of the OS:</span> Interface between users/applications and hardware; manages resources and provides services.</li>
+          <li><span class="topic">Kernel and user space:</span> Kernel runs with high privileges managing memory, processes, and devices; user space runs applications.</li>
+          <li><span class="topic">Processes and threads:</span> Running programs, scheduling, context switching, and basic process states.</li>
+          <li><span class="topic">File systems:</span> Directories, paths, and permissions; how the OS organises and controls access to stored data.</li>
+          <li><span class="topic">Drivers:</span> Software components allowing the OS to communicate with hardware devices.</li>
+          <li><span class="topic">Security basics:</span> Accounts, groups, and permissions as core primitives for OS-level security.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-windows-basics">
+        <div class="room-title">
+          <h3>Windows Basics</h3>
+          <span class="room-pill">Windows GUI</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Become comfortable navigating Windows via its graphical interface and core system tools.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">NTFS:</span> New Technology File System – modern Windows file system with permissions and ACLs.</li>
+          <li><span class="keyword">UAC:</span> User Account Control – feature that prompts you when actions need elevated privileges.</li>
+          <li><span class="keyword">Control Panel:</span> Legacy Windows interface for managing system settings.</li>
+          <li><span class="keyword">Task Manager:</span> Utility for viewing and managing running processes and system resource usage.</li>
+          <li><span class="keyword">Local user:</span> Account defined on a single computer rather than centrally (like in a domain).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Desktop and Start Menu:</span> Navigating applications, settings, and common system locations.</li>
+          <li><span class="topic">NTFS file system:</span> Directories, file attributes, basic permissions, and why NTFS matters for security.</li>
+          <li><span class="topic">Control Panel & Settings:</span> Managing users, installed programs, networking, and system configuration.</li>
+          <li><span class="topic">User Account Control (UAC):</span> Mechanism for elevating privileges and limiting silent administrative actions.</li>
+          <li><span class="topic">Task Manager and system tools:</span> Inspecting running processes, startup programs, and resource usage.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-linux-cli-basics">
+        <div class="room-title">
+          <h3>Linux CLI Basics</h3>
+          <span class="room-pill">Linux shell</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn to navigate Linux systems using the command line, a critical skill for security work.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Shell:</span> Program that reads commands and passes them to the OS (e.g., Bash).</li>
+          <li><span class="keyword">Terminal:</span> Application that provides the text interface to the shell.</li>
+          <li><span class="keyword">Home directory:</span> User’s main directory holding personal files and settings.</li>
+          <li><span class="keyword">Permission bits:</span> Read, write, execute flags for user, group, and others on files/directories.</li>
+          <li><span class="keyword">Root user:</span> Superuser account with full control on Linux systems.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Shell and terminal:</span> Using shells like Bash to run commands and scripts.</li>
+          <li><span class="topic">Filesystem layout:</span> Standard Linux directories such as <code>/home</code>, <code>/etc</code>, <code>/var</code>, <code>/bin</code>, and <code>/tmp</code>.</li>
+          <li><span class="topic">Navigation commands:</span> <code>ls</code>, <code>cd</code>, <code>pwd</code>, <code>cat</code>, <code>less</code>, and <code>file</code>.</li>
+          <li><span class="topic">File operations:</span> Creating, copying, moving, and deleting files and directories with <code>touch</code>, <code>cp</code>, <code>mv</code>, and <code>rm</code>.</li>
+          <li><span class="topic">Permissions and ownership:</span> <code>chmod</code>, <code>chown</code>, and understanding read/write/execute bits for user, group, and others.</li>
+          <li><span class="topic">Getting help:</span> Using <code>man</code> pages and <code>--help</code> flags to learn new commands.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-windows-cli-basics">
+        <div class="room-title">
+          <h3>Windows CLI Basics</h3>
+          <span class="room-pill">Windows command line</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Windows command-line tools to gather system information and interact with the file system and network.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Command Prompt:</span> Traditional Windows command-line interpreter (cmd.exe).</li>
+          <li><span class="keyword">PowerShell:</span> More powerful shell with scripting and object support.</li>
+          <li><span class="keyword">Environment variable:</span> Named value that affects how processes run (e.g., PATH).</li>
+          <li><span class="keyword">Administrator:</span> Windows account with elevated privileges.</li>
+          <li><span class="keyword">Interface alias:</span> Name Windows gives to a network interface (e.g., Ethernet0).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Command Prompt vs PowerShell:</span> Basic differences and when each might be used.</li>
+          <li><span class="topic">Filesystem commands:</span> <code>dir</code>, <code>cd</code>, <code>copy</code>, <code>move</code>, <code>del</code>, and working with paths.</li>
+          <li><span class="topic">System info commands:</span> <code>whoami</code>, <code>hostname</code>, <code>systeminfo</code>, and environment variables.</li>
+          <li><span class="topic">Network commands:</span> <code>ipconfig</code>, <code>ping</code>, <code>netstat</code>, and basic connectivity checks.</li>
+          <li><span class="topic">Administration basics:</span> Running shells as administrator and the implications for security.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-os-security">
+        <div class="room-title">
+          <h3>Operating System Security</h3>
+          <span class="room-pill">Hardening basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Explore how operating systems enforce security and how to harden them against attacks.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Least privilege:</span> Principle of giving users and processes only the access they need.</li>
+          <li><span class="keyword">Patch:</span> Update that fixes bugs or security vulnerabilities in software.</li>
+          <li><span class="keyword">Firewall:</span> System that filters network traffic based on rules.</li>
+          <li><span class="keyword">Audit log:</span> Log specifically used to record security-relevant events.</li>
+          <li><span class="keyword">Remote access:</span> Connecting to a system over the network (e.g., SSH, RDP).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">User accounts and groups:</span> Principle of least privilege; limiting administrative access.</li>
+          <li><span class="topic">Authentication:</span> Password policies, multi-factor authentication, and SSH key-based login.</li>
+          <li><span class="topic">Updates and patching:</span> Keeping OS and software current to close known vulnerabilities.</li>
+          <li><span class="topic">Built-in security features:</span> Firewalls, Defender/anti-malware, AppLocker, SELinux/AppArmor, and similar controls.</li>
+          <li><span class="topic">Logging and auditing:</span> System logs, event logs, and audit policies for detecting suspicious behaviour.</li>
+          <li><span class="topic">Remote access security:</span> Secure SSH configuration and restricting remote administrative interfaces.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 6 -->
+    <section class="module" id="module-6">
+      <div class="module-header">Module 6</div>
+      <h2>Software Basics</h2>
+      <p class="tagline">How data is represented and encoded, plus first steps in Python, JavaScript, and SQL.</p>
+
+      <div class="room" id="room-data-representation">
+        <div class="room-title">
+          <h3>Data Representation</h3>
+          <span class="room-pill">Bits & numbers</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how computers represent numbers, text, and other information using bits.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Bit:</span> Smallest unit of data in a computer (0 or 1).</li>
+          <li><span class="keyword">Byte:</span> Group of 8 bits, often used as the basic addressable unit of memory.</li>
+          <li><span class="keyword">Binary:</span> Base-2 number system using only 0 and 1.</li>
+          <li><span class="keyword">Hexadecimal:</span> Base-16 number system, convenient shorthand for binary.</li>
+          <li><span class="keyword">Overflow:</span> Error that occurs when a value is too large to be stored in the available bits.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Bits and bytes:</span> Bits as 0/1 values; bytes as groups of 8 bits; why binary is used at the hardware level.</li>
+          <li><span class="topic">Number systems:</span> Converting between binary, decimal, and hexadecimal, and why hex is convenient for humans.</li>
+          <li><span class="topic">Integers and ranges:</span> Signed vs unsigned integers and how many values fit in 8, 16, 32, or 64 bits.</li>
+          <li><span class="topic">Floating-point basics:</span> Approximate representation of real numbers and the concept of precision errors.</li>
+          <li><span class="topic">Implications for security:</span> Integer overflow, truncation, and type confusion as sources of vulnerabilities.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-data-encoding">
+        <div class="room-title">
+          <h3>Data Encoding</h3>
+          <span class="room-pill">Text & binary formats</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how characters and structured data are encoded so systems can store and exchange them reliably.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">ASCII:</span> Early character encoding standard primarily for English text.</li>
+          <li><span class="keyword">Unicode / UTF‑8:</span> Modern encoding standard that supports many scripts and symbols.</li>
+          <li><span class="keyword">Base64:</span> Encoding scheme that represents binary data as text using 64 characters.</li>
+          <li><span class="keyword">URL encoding:</span> Encoding of special characters in URLs (e.g., space becomes %20).</li>
+          <li><span class="keyword">Hash vs encoding:</span> Hashing is one-way; encoding is reversible with the correct method.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Character encodings:</span> ASCII vs Unicode/UTF‑8 and why correct encoding/decoding prevents garbled text.</li>
+          <li><span class="topic">Common encodings:</span> Base64 for representing binary data as text; URL encoding for safe transmission in URLs.</li>
+          <li><span class="topic">Files and formats:</span> How file types define specific structures (JSON, XML, images, executables).</li>
+          <li><span class="topic">Encoding vs hashing vs encryption:</span> Encoding is reversible formatting; hashing is one-way; encryption is reversible with a key.</li>
+          <li><span class="topic">Security relevance:</span> Understanding encodings helps when analysing payloads, logs, or obfuscated malicious data.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-python-demo">
+        <div class="room-title">
+          <h3>Python: Simple Demo</h3>
+          <span class="room-pill">First steps in Python</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Get hands-on with basic Python syntax and concepts commonly used in automation and security scripting.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Variable:</span> Named storage for a value (number, string, list, etc.).</li>
+          <li><span class="keyword">Data type:</span> The kind of value a variable holds (int, str, bool, list, etc.).</li>
+          <li><span class="keyword">Loop:</span> Structure that repeats code multiple times (<code>for</code>, <code>while</code>).</li>
+          <li><span class="keyword">Function:</span> Reusable block of code with a name, arguments, and optional return value.</li>
+          <li><span class="keyword">Module:</span> Separate Python file that can be imported to reuse its functions.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Variables and types:</span> Storing values (numbers, strings, booleans, lists) in variables.</li>
+          <li><span class="topic">Input and output:</span> Reading input, printing results, and simple console interactions.</li>
+          <li><span class="topic">Control flow:</span> <code>if</code>/<code>elif</code>/<code>else</code>, <code>for</code> and <code>while</code> loops for branching and repetition.</li>
+          <li><span class="topic">Functions:</span> Grouping logic into reusable functions with parameters and return values.</li>
+          <li><span class="topic">Practical uses:</span> Small scripts for automating tasks like parsing text, making requests, or processing files.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-js-demo">
+        <div class="room-title">
+          <h3>JavaScript: Simple Demo</h3>
+          <span class="room-pill">First steps in JS</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Experience basic JavaScript, especially how it runs in the browser and interacts with web pages.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">DOM:</span> Document Object Model – representation of HTML elements in a page.</li>
+          <li><span class="keyword">Event:</span> Action that happens in the browser (click, keypress, load) that code can react to.</li>
+          <li><span class="keyword">Callback:</span> Function passed as an argument to be executed later, often on events.</li>
+          <li><span class="keyword">Console:</span> Browser tool that shows logs and errors from JavaScript.</li>
+          <li><span class="keyword">XSS (high level):</span> Cross-site scripting – injection of malicious JavaScript into web pages.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Variables and types:</span> Using <code>let</code> and <code>const</code>, working with strings, numbers, arrays, and objects.</li>
+          <li><span class="topic">DOM manipulation:</span> Selecting elements, changing text/HTML, and responding to events like clicks.</li>
+          <li><span class="topic">Functions and events:</span> Defining functions and binding them to UI events.</li>
+          <li><span class="topic">Console and debugging:</span> Using <code>console.log</code> and browser dev tools to inspect state.</li>
+          <li><span class="topic">Security context:</span> Understanding how client-side scripts can be abused (e.g., via XSS) highlights the need for sanitisation.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-sql-basics">
+        <div class="room-title">
+          <h3>Database SQL Basics</h3>
+          <span class="room-pill">Relational databases</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how relational databases store data and how SQL is used to retrieve and modify it.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Table:</span> Collection of related data organised into rows and columns.</li>
+          <li><span class="keyword">Primary key:</span> Column whose values uniquely identify each row in a table.</li>
+          <li><span class="keyword">Foreign key:</span> Column that links rows in one table to rows in another.</li>
+          <li><span class="keyword">Query:</span> SQL statement that asks the database for information or changes data.</li>
+          <li><span class="keyword">SQL injection (high level):</span> Attack where unsanitised input is interpreted as part of an SQL query.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Tables, rows, and columns:</span> How structured data is organised in relational databases.</li>
+          <li><span class="topic">Primary keys and relationships:</span> Unique identifiers and foreign keys linking related tables.</li>
+          <li><span class="topic">Basic queries:</span> <code>SELECT</code> with <code>WHERE</code>, <code>ORDER BY</code>, and <code>LIMIT</code> to read data.</li>
+          <li><span class="topic">Modifying data:</span> <code>INSERT</code>, <code>UPDATE</code>, and <code>DELETE</code> statements.</li>
+          <li><span class="topic">Security relevance:</span> Why user input must be parameterised to prevent SQL injection attacks.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 7 -->
+    <section class="module" id="module-7">
+      <div class="module-header">Module 7</div>
+      <h2>Attacks and Defences</h2>
+      <p class="tagline">Bringing together everything you’ve learned by looking at core models, crypto, and attacker/defender mindsets.</p>
+
+      <div class="room" id="room-cia-triad">
+        <div class="room-title">
+          <h3>The CIA Triad</h3>
+          <span class="room-pill">Security model</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn the core model that guides information security: confidentiality, integrity, and availability.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Confidentiality:</span> Keeping data secret from unauthorised people.</li>
+          <li><span class="keyword">Integrity:</span> Ensuring data is accurate and has not been changed in an unauthorised way.</li>
+          <li><span class="keyword">Availability:</span> Ensuring systems and data are accessible when needed.</li>
+          <li><span class="keyword">Control:</span> Any measure put in place to reduce risk (technical, administrative, or physical).</li>
+          <li><span class="keyword">Trade-off:</span> Balancing security, usability, and cost when choosing controls.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Confidentiality:</span> Ensuring data is only accessible to authorised people (encryption, access control, data classification).</li>
+          <li><span class="topic">Integrity:</span> Ensuring data is accurate and unaltered (hashing, checksums, digital signatures, audit trails).</li>
+          <li><span class="topic">Availability:</span> Ensuring systems and data are accessible when needed (redundancy, backups, DDoS protection).</li>
+          <li><span class="topic">Trade-offs:</span> Balancing security controls so they do not undermine usability or business needs.</li>
+          <li><span class="topic">Using CIA in practice:</span> Analysing risks and designing controls by asking how each control affects confidentiality, integrity, and availability.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-crypto-concepts">
+        <div class="room-title">
+          <h3>Cryptography Concepts</h3>
+          <span class="room-pill">Protecting data</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Grasp the basic building blocks of cryptography used to protect data in transit and at rest.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Symmetric encryption:</span> Same key used for both encryption and decryption.</li>
+          <li><span class="keyword">Asymmetric encryption:</span> Pair of keys (public and private) used for encryption/decryption.</li>
+          <li><span class="keyword">Hash function:</span> One-way function that turns input data into a fixed-size output.</li>
+          <li><span class="keyword">Digital signature:</span> Cryptographic way to prove data came from a specific sender and was not changed.</li>
+          <li><span class="keyword">Certificate:</span> Document that binds a public key to an identity, signed by a certificate authority.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Symmetric vs asymmetric crypto:</span> Shared-key algorithms (e.g., AES) vs public/private key pairs (e.g., RSA, ECC).</li>
+          <li><span class="topic">Hash functions:</span> One-way functions used for integrity checks and password storage.</li>
+          <li><span class="topic">Digital signatures and certificates:</span> Proving origin and integrity of data; role of certificate authorities and PKI.</li>
+          <li><span class="topic">TLS basics:</span> How HTTPS uses certificates and keys to secure web traffic.</li>
+          <li><span class="topic">Common pitfalls:</span> Weak algorithms, poor key management, and reusing keys or IVs undermining security.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-become-hacker">
+        <div class="room-title">
+          <h3>Become a Hacker</h3>
+          <span class="room-pill">Offensive journey</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Connect your fundamentals into an ethical hacking mindset and high-level methodology.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Kill chain:</span> Model describing the stages of a cyber attack from recon to actions on objectives.</li>
+          <li><span class="keyword">Enumeration:</span> Systematic discovery of services, users, and resources on a target.</li>
+          <li><span class="keyword">Post-exploitation:</span> Activities done after initial access (pivoting, persistence, data exfiltration).</li>
+          <li><span class="keyword">Pivoting:</span> Using a compromised system to reach other systems.</li>
+          <li><span class="keyword">OPSEC:</span> Operational security – protecting your own traces and information while testing.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Ethical hacking principles:</span> Legal authorization, scopes, non-disclosure, and professionalism.</li>
+          <li><span class="topic">Kill chain / attack lifecycle:</span> Reconnaissance, scanning and enumeration, gaining access, maintaining access, covering tracks.</li>
+          <li><span class="topic">Common tooling:</span> Scanners (Nmap), web proxies (Burp), wordlists, and basic scripting.</li>
+          <li><span class="topic">Learning strategy:</span> Using lab platforms, CTFs, and writeups to build a structured skill set.</li>
+          <li><span class="topic">Specialisation paths:</span> Web app hacking, network penetration testing, wireless, social engineering, and more.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-become-defender">
+        <div class="room-title">
+          <h3>Become a Defender</h3>
+          <span class="room-pill">Defensive journey</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use your foundations to think like a blue teamer who detects, prevents, and responds to attacks.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SOC analyst:</span> Defender who monitors alerts and investigates suspicious activity.</li>
+          <li><span class="keyword">Playbook / runbook:</span> Documented step-by-step procedure for handling common incidents.</li>
+          <li><span class="keyword">Telemetry:</span> Data collected from systems to show what is happening (logs, metrics, traces).</li>
+          <li><span class="keyword">Detection rule:</span> Logic in a security tool that looks for a specific pattern of malicious activity.</li>
+          <li><span class="keyword">Hardening baseline:</span> Standard secure configuration applied across systems.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Security operations basics:</span> SOC structure, alert triage, incident tickets, and runbooks.</li>
+          <li><span class="topic">Telemetry and visibility:</span> Logs, endpoint events, network traffic, and cloud audit trails as data sources.</li>
+          <li><span class="topic">Detection engineering:</span> Writing and tuning rules, correlation logic, and use cases in SIEM and detection tools.</li>
+          <li><span class="topic">Preventive controls:</span> Hardening baselines, security policies, and automated enforcement (GPOs, configuration management).</li>
+          <li><span class="topic">Career progression:</span> Growing from entry-level analyst into senior defender, threat hunter, or incident responder.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+  </main>
+</body>
+</html>

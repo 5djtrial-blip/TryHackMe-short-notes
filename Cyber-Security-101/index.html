@@ -1,0 +1,1533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cyber Security 101 Path – Keywords & Key Concepts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; margin: 0; padding: 2rem 1rem 4rem; background: #060b14; color: #e2e8f0; }
+    main { max-width: 1050px; margin: 0 auto; background: rgba(15, 23, 42, 0.96); padding: 2rem 2.5rem; box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35); border: 1px solid rgba(148, 163, 184, 0.14); border-radius: 18px; }
+    h1, h2, h3 { color: #f8fafc; margin-top: 1.6rem; }
+    h1 { margin-top: 0; font-size: 2rem; }
+    h2 { border-bottom: 2px solid rgba(148, 163, 184, 0.18); padding-bottom: 0.25rem; }
+    h3 { margin-bottom: 0.4rem; margin-top: 0.4rem; font-size: larger; color: #7dd3fc;}
+    p { margin: 0.4rem 0 0.6rem; color: #cbd5e1; }
+    .module { margin-top: 2rem; }
+    .module-header { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: #94a3b8; margin-bottom: 0.3rem; }
+    .room { margin-top: 1.2rem; padding: 1rem 1.1rem 1rem; border-left: 3px solid rgba(56, 189, 248, 0.35); background: rgba(15, 23, 42, 0.78); border-radius: 10px; }
+    .room-title { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; }
+    .room-pill { font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(56, 189, 248, 0.16); color: #7dd3fc; white-space: nowrap; }
+    .section-label { font-weight: 600; margin-top: 0.4rem; color: #cbd5e1; }
+    ul { margin: 0.3rem 0 0.4rem 1.3rem; padding: 0; }
+    li { margin: 0.15rem 0; }
+    .topic { font-weight: 600; }
+    .keyword { font-weight: 600; }
+    .tagline { color: #94a3b8; font-size: 0.95rem; margin-bottom: 0.4rem; }
+    code { background: rgba(148, 163, 184, 0.12); padding: 0.12rem 0.28rem; border-radius: 0.35rem; color: #e2e8f0; }
+    .top-link { font-size: 0.8rem; text-align: right; margin-top: 0.2rem; }
+    .top-link a { color: #7dd3fc; text-decoration: none; }
+    .top-link a:hover { text-decoration: underline; }
+    .meta { font-size: 0.85rem; color: #94a3b8; margin-bottom: 0.6rem; }
+    .intro-box { padding: 0.9rem 1rem; background: rgba(56, 189, 248, 0.08); border-radius: 10px; border: 1px solid rgba(56, 189, 248, 0.2); margin-bottom: 1rem; }
+    @media (max-width: 720px) {
+      main { padding: 1.4rem 1.1rem 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="top">Cyber Security 101 Path – Keywords & Key Concepts</h1>
+
+    <div class="intro-box">
+      <p>Before starting a room, skim its <strong>Keywords to know</strong> so unfamiliar terms are clear. While or after doing the room, use <strong>Key ideas from the room</strong> as a revision checklist to confirm you understand the core concepts and tools.</p>
+    </div>
+
+    <!-- Module 1 -->
+    <section class="module" id="module-1">
+      <div class="module-header">Module 1</div>
+      <h2>Start Your Cyber Security Journey</h2>
+      <p class="tagline">Get a feel for offensive and defensive security and build the search skills needed to learn fast.</p>
+
+      <div class="room" id="room-offsec-intro">
+        <div class="room-title">
+          <h3>Offensive Security Intro</h3>
+          <span class="room-pill">Red team mindset</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how ethical hackers think and how offensive security finds and proves weaknesses.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Ethical hacking:</span> Legally testing systems for weaknesses with explicit permission.</li>
+          <li><span class="keyword">Attack surface:</span> All the ways an attacker can interact with your systems.</li>
+          <li><span class="keyword">Reconnaissance (recon):</span> Collecting information about a target before attempting attacks.</li>
+          <li><span class="keyword">Exploit:</span> Technique or code that takes advantage of a vulnerability.</li>
+          <li><span class="keyword">Privilege escalation:</span> Moving from low privileges to higher ones (e.g., user → admin).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Offensive vs defensive:</span> Offence focuses on breaking in to find weaknesses; defence focuses on preventing and detecting attacks.</li>
+          <li><span class="topic">Attacker mindset:</span> Thinking creatively about what could go wrong and how small issues chain into full compromise.</li>
+          <li><span class="topic">Typical attack flow:</span> Reconnaissance, scanning, exploitation, privilege escalation, persistence, and covering tracks.</li>
+          <li><span class="topic">Responsible behaviour:</span> Only test systems you are authorised to test, and report findings so they can be fixed.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-defsec-intro">
+        <div class="room-title">
+          <h3>Defensive Security Intro</h3>
+          <span class="room-pill">Blue team mindset</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> See what defenders do: monitoring, detection, incident response, and continuous improvement.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Blue team:</span> The defenders responsible for protecting systems and responding to attacks.</li>
+          <li><span class="keyword">Alert:</span> Notification generated by a security tool when suspicious activity is detected.</li>
+          <li><span class="keyword">Incident response:</span> Structured process for handling security incidents from detection to recovery.</li>
+          <li><span class="keyword">Playbook:</span> Documented step-by-step procedure for specific incident types.</li>
+          <li><span class="keyword">Defense-in-depth:</span> Multiple overlapping security controls so that one failure does not mean total compromise.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Visibility:</span> Logs, alerts, and telemetry are critical for seeing what is happening in the environment.</li>
+          <li><span class="topic">Incident lifecycle:</span> Preparation, detection, analysis, containment, eradication, recovery, and lessons learned.</li>
+          <li><span class="topic">Security tools:</span> Firewalls, endpoint protection, IDS/IPS, SIEMs, and EDR tools help defenders detect and stop attacks.</li>
+          <li><span class="topic">Risk reduction:</span> Patch management, secure configuration, and user awareness training reduce the likelihood and impact of attacks.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-search-skills">
+        <div class="room-title">
+          <h3>Search Skills</h3>
+          <span class="room-pill">Research skills</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how to quickly find high-quality information, documentation, and writeups to solve problems.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Search operator:</span> Special syntax (quotes, site:, filetype:, etc.) that refines search results.</li>
+          <li><span class="keyword">Documentation:</span> Official guides and references for tools, languages, and platforms.</li>
+          <li><span class="keyword">Writeup:</span> Step-by-step explanation of how someone solved a lab or CTF challenge.</li>
+          <li><span class="keyword">OSINT:</span> Open-source intelligence – collecting data from public sources.</li>
+          <li><span class="keyword">Source credibility:</span> How trustworthy a source is based on author, site, and evidence.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Effective querying:</span> Using quotes, logical operators, and site filters to narrow search results.</li>
+          <li><span class="topic">Using official docs:</span> Reading and understanding man pages, vendor docs, and standards specifications.</li>
+          <li><span class="topic">Leveraging community:</span> Blogs, GitHub repos, and forum threads often contain practical tips and troubleshooting steps.</li>
+          <li><span class="topic">Verifying information:</span> Cross-checking multiple sources to avoid copying outdated or incorrect advice.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 2 -->
+    <section class="module" id="module-2">
+      <div class="module-header">Module 2</div>
+      <h2>Linux Fundamentals</h2>
+      <p class="tagline">Build a solid Linux command-line foundation across three progressive rooms.</p>
+
+      <div class="room" id="room-linux-fundamentals-1">
+        <div class="room-title">
+          <h3>Linux Fundamentals Part 1</h3>
+          <span class="room-pill">Linux basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn what Linux is and practice the most essential commands on an interactive terminal.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Linux:</span> Family of open-source operating systems based on Unix, widely used in servers and security.</li>
+          <li><span class="keyword">Terminal:</span> Text-based interface to interact with the system using commands.</li>
+          <li><span class="keyword">Shell:</span> Program (e.g., Bash) that reads commands and runs them.</li>
+          <li><span class="keyword">Home directory:</span> User’s personal directory for files and settings.</li>
+          <li><span class="keyword">Path:</span> Location of a file or directory in the filesystem (e.g., <code>/home/user/file.txt</code>).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Linux overview:</span> What Linux is, where it is used, and why it matters for cyber security.</li>
+          <li><span class="topic">Basic navigation:</span> Using <code>ls</code>, <code>cd</code>, <code>pwd</code>, and <code>clear</code> to move around the filesystem.</li>
+          <li><span class="topic">Inspecting files:</span> Displaying file contents with <code>cat</code>, <code>less</code>, and <code>file</code>.</li>
+          <li><span class="topic">Searching & filtering:</span> Using commands like <code>find</code> and <code>grep</code> to locate files and text.</li>
+          <li><span class="topic">Shell operators:</span> Basics like output redirection (<code>></code>, <code>>></code>) and simple command chaining.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-linux-fundamentals-2">
+        <div class="room-title">
+          <h3>Linux Fundamentals Part 2</h3>
+          <span class="room-pill">Users & permissions</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Go deeper into user management, file permissions, and system services in Linux.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Root user:</span> Superuser account with full control over the system.</li>
+          <li><span class="keyword">User / group:</span> Accounts and collections of users used for access control.</li>
+          <li><span class="keyword">Permissions:</span> Read, write, execute rights for user, group, and others.</li>
+          <li><span class="keyword">Service:</span> Background process, often started at boot, that provides functionality (e.g., web server).</li>
+          <li><span class="keyword">Package manager:</span> Tool that installs, updates, and removes software (e.g., <code>apt</code>).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">User and group management:</span> Creating and managing users/groups, and understanding <code>/etc/passwd</code> and <code>/etc/group</code>.</li>
+          <li><span class="topic">Permissions model:</span> Using <code>chmod</code> and <code>chown</code> to change permissions and ownership.</li>
+          <li><span class="topic">Using sudo:</span> Running commands with elevated privileges and associated security implications.</li>
+          <li><span class="topic">Managing software:</span> Installing and updating packages with tools like <code>apt</code> or <code>yum</code>.</li>
+          <li><span class="topic">Working with services:</span> Starting, stopping, and checking status of services with <code>systemctl</code> or similar tools.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-linux-fundamentals-3">
+        <div class="room-title">
+          <h3>Linux Fundamentals Part 3</h3>
+          <span class="room-pill">Processes & networking</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn about processes, logs, and basic Linux networking commands.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Process:</span> Running instance of a program.</li>
+          <li><span class="keyword">PID:</span> Process ID – unique number assigned to each process.</li>
+          <li><span class="keyword">Log file:</span> File where applications and the system record events.</li>
+          <li><span class="keyword">Interface:</span> Network adapter on the system (e.g., <code>eth0</code>).</li>
+          <li><span class="keyword">Listening port:</span> Port on which a process is waiting for incoming connections.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Process management:</span> Listing and controlling processes with tools like <code>ps</code>, <code>top</code>, and <code>kill</code>.</li>
+          <li><span class="topic">Log basics:</span> Common log locations (e.g., <code>/var/log</code>) and how to read logs with <code>less</code> and <code>tail</code>.</li>
+          <li><span class="topic">Network configuration:</span> Viewing IP addresses and interfaces with <code>ip</code> or <code>ifconfig</code>.</li>
+          <li><span class="topic">Connections and ports:</span> Using <code>netstat</code> or <code>ss</code> to view listening services and established connections.</li>
+          <li><span class="topic">Combining skills:</span> Troubleshooting simple issues by checking processes, logs, and network state.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 3 -->
+    <section class="module" id="module-3">
+      <div class="module-header">Module 3</div>
+      <h2>Windows and AD Fundamentals</h2>
+      <p class="tagline">Learn Windows internals and how Active Directory structures users, computers, and permissions in organisations.</p>
+
+      <div class="room" id="room-windows-fundamentals-1">
+        <div class="room-title">
+          <h3>Windows Fundamentals 1</h3>
+          <span class="room-pill">Windows overview</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Get familiar with Windows layout, file system, and basic configuration using the GUI.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">NTFS:</span> New Technology File System – Windows file system supporting permissions and metadata.</li>
+          <li><span class="keyword">User account:</span> Identity used to log into Windows with specific permissions.</li>
+          <li><span class="keyword">Control Panel / Settings:</span> Interfaces for changing system and user configuration.</li>
+          <li><span class="keyword">Registry:</span> Hierarchical database storing Windows configuration.</li>
+          <li><span class="keyword">Service:</span> Background process managed by the Service Control Manager.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Navigating Windows:</span> Using the Start menu, File Explorer, and Settings to find information.</li>
+          <li><span class="topic">File system basics:</span> Understanding system vs user folders and typical paths.</li>
+          <li><span class="topic">Accounts and permissions:</span> Difference between standard and administrative accounts.</li>
+          <li><span class="topic">Core tools:</span> Task Manager, Event Viewer, and Services for system visibility.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-windows-fundamentals-2">
+        <div class="room-title">
+          <h3>Windows Fundamentals 2</h3>
+          <span class="room-pill">Services & security</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Dive deeper into Windows services, management tools, and built-in security features.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">MMC:</span> Microsoft Management Console – framework for admin snap-ins.</li>
+          <li><span class="keyword">Event log:</span> Structured record of system, application, and security events.</li>
+          <li><span class="keyword">Local Security Policy:</span> Interface for configuring security-related settings.</li>
+          <li><span class="keyword">Defender:</span> Built-in Windows anti-malware protection.</li>
+          <li><span class="keyword">GPO (high level):</span> Group Policy Object – collection of settings applied to systems and users.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">System management:</span> Using MMC tools and management consoles to inspect services and configuration.</li>
+          <li><span class="topic">Event logging:</span> Reading and filtering logs in Event Viewer for troubleshooting and security.</li>
+          <li><span class="topic">Security features:</span> Windows Defender, firewall, and related tools for host protection.</li>
+          <li><span class="topic">Policy basics:</span> How local policies influence password rules, audit behaviour, and more.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-windows-fundamentals-3">
+        <div class="room-title">
+          <h3>Windows Fundamentals 3</h3>
+          <span class="room-pill">Networking & sharing</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Explore Windows networking, shares, and common misconfigurations relevant to security.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SMB:</span> Server Message Block – protocol Windows uses for file and printer sharing.</li>
+          <li><span class="keyword">Share:</span> Resource (folder/printer) made available over the network.</li>
+          <li><span class="keyword">NetBIOS name:</span> Legacy name used for identifying Windows systems on LANs.</li>
+          <li><span class="keyword">Remote Desktop (RDP):</span> Protocol for remote graphical access to a Windows system.</li>
+          <li><span class="keyword">Workgroup / domain:</span> Methods of grouping Windows machines in small vs enterprise networks.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Network configuration:</span> Viewing adapters, IP addresses, and DNS settings.</li>
+          <li><span class="topic">File sharing:</span> Creating and securing network shares; risks of open or misconfigured shares.</li>
+          <li><span class="topic">Remote access:</span> Basics of RDP and remote management tools.</li>
+          <li><span class="topic">Common weaknesses:</span> Weak share permissions, exposed admin shares, and legacy protocols.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-ad-basics">
+        <div class="room-title">
+          <h3>Active Directory Basics</h3>
+          <span class="room-pill">AD overview</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand what Active Directory is, how it organises users and computers, and why it matters for security.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Domain:</span> Logical group of users, computers, and resources managed together.</li>
+          <li><span class="keyword">Domain controller:</span> Server that runs Active Directory and handles authentication.</li>
+          <li><span class="keyword">OU (Organisational Unit):</span> Container used to group objects for management and policy.</li>
+          <li><span class="keyword">Kerberos (high level):</span> Authentication protocol commonly used in AD environments.</li>
+          <li><span class="keyword">Group Policy:</span> Mechanism for applying settings to users and computers in a domain.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">AD purpose:</span> Centralised identity and access management in Windows networks.</li>
+          <li><span class="topic">Objects and attributes:</span> Users, computers, groups, OUs, and their properties.</li>
+          <li><span class="topic">Authentication flow:</span> High-level view of how logons work in a domain environment.</li>
+          <li><span class="topic">Security significance:</span> Why domain controllers and AD configuration are high-value targets for attackers.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 4 -->
+    <section class="module" id="module-4">
+      <div class="module-header">Module 4</div>
+      <h2>Command Line</h2>
+      <p class="tagline">Work efficiently with Windows and Linux through their command-line interfaces.</p>
+
+      <div class="room" id="room-windows-cli">
+        <div class="room-title">
+          <h3>Windows Command Line</h3>
+          <span class="room-pill">cmd.exe basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how to use the classic Windows Command Prompt to work with files, system info, and networking.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Command Prompt:</span> Traditional Windows shell (cmd.exe).</li>
+          <li><span class="keyword">Environment variable:</span> Named value used by the OS and apps (e.g., PATH).</li>
+          <li><span class="keyword">Batch file:</span> Text file containing a sequence of commands to run.</li>
+          <li><span class="keyword">Drive letter:</span> Identifier for a filesystem volume (C:, D:, etc.).</li>
+          <li><span class="keyword">Pipe (<code>|</code>):</span> Operator to send output of one command into another command.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Filesystem navigation:</span> Using <code>dir</code>, <code>cd</code>, and paths to move around.</li>
+          <li><span class="topic">Working with files:</span> Creating, copying, moving, and deleting files and directories.</li>
+          <li><span class="topic">System info:</span> Commands like <code>whoami</code>, <code>hostname</code>, and <code>systeminfo</code> to gather details.</li>
+          <li><span class="topic">Basic networking:</span> <code>ipconfig</code>, <code>ping</code>, and <code>netstat</code> for simple network checks.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-powershell">
+        <div class="room-title">
+          <h3>Windows PowerShell</h3>
+          <span class="room-pill">PowerShell basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use PowerShell to administer Windows more powerfully with objects, pipelines, and cmdlets.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Cmdlet:</span> PowerShell command (verb-noun) that works with objects.</li>
+          <li><span class="keyword">Object:</span> Structured data type with properties and methods, passed through the pipeline.</li>
+          <li><span class="keyword">Pipeline:</span> Mechanism that passes objects between cmdlets.</li>
+          <li><span class="keyword">Module:</span> Collection of related cmdlets and functions.</li>
+          <li><span class="keyword">Script:</span> File containing a sequence of PowerShell commands.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Discovering cmdlets:</span> Using <code>Get-Command</code> and <code>Get-Help</code>.</li>
+          <li><span class="topic">Working with objects:</span> Understanding properties and filtering/selecting objects.</li>
+          <li><span class="topic">Pipelines:</span> Building pipelines like <code>Get-Process | Where-Object</code> to filter data.</li>
+          <li><span class="topic">Automation:</span> Simple scripts to automate repetitive admin tasks.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-linux-shells">
+        <div class="room-title">
+          <h3>Linux Shells</h3>
+          <span class="room-pill">Shell usage</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand different Linux shells and practice navigation, scripting, and remote access basics.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Bash:</span> Popular Linux shell used in many distributions.</li>
+          <li><span class="keyword">Prompt:</span> Line where the shell waits for your commands.</li>
+          <li><span class="keyword">Alias:</span> Shortcut name for a longer command.</li>
+          <li><span class="keyword">Shell script:</span> File containing shell commands executed in order.</li>
+          <li><span class="keyword">SSH:</span> Secure Shell protocol for remote command-line access.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Shell choices:</span> Different shells (Bash, Zsh, etc.) and their roles.</li>
+          <li><span class="topic">Productivity features:</span> Tab completion, history, aliases, and environment variables.</li>
+          <li><span class="topic">Basic scripting:</span> Writing simple shell scripts with shebang lines and execute permissions.</li>
+          <li><span class="topic">Remote usage:</span> Connecting to remote Linux systems with SSH.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 5 -->
+    <section class="module" id="module-5">
+      <div class="module-header">Module 5</div>
+      <h2>Networking</h2>
+      <p class="tagline">Learn core networking concepts and tools used heavily in security work.</p>
+
+      <div class="room" id="room-networking-concepts">
+        <div class="room-title">
+          <h3>Networking Concepts</h3>
+          <span class="room-pill">Conceptual networking</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand core networking terms and how data moves through networks.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">IP address:</span> Numerical label assigned to each device on a network.</li>
+          <li><span class="keyword">Subnet:</span> Logical subdivision of a network.</li>
+          <li><span class="keyword">Gateway:</span> Device that routes traffic from one network to another.</li>
+          <li><span class="keyword">Protocol:</span> Set of rules governing communication (TCP, UDP, HTTP, etc.).</li>
+          <li><span class="keyword">Latency:</span> Time delay between sending and receiving data.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Network layers:</span> How networks are logically layered (e.g., OSI/TCP-IP models).</li>
+          <li><span class="topic">Addressing:</span> Public vs private IPs, subnets, and routing basics.</li>
+          <li><span class="topic">Ports and services:</span> Mapping well-known ports to common services.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-networking-essentials">
+        <div class="room-title">
+          <h3>Networking Essentials</h3>
+          <span class="room-pill">Practical networking</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Apply networking fundamentals with practical tools and troubleshooting steps.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">DNS:</span> Domain Name System – translates domain names to IP addresses.</li>
+          <li><span class="keyword">DHCP:</span> Dynamic Host Configuration Protocol – automatically assigns IP configuration.</li>
+          <li><span class="keyword">Traceroute:</span> Tool to see the path packets take across networks.</li>
+          <li><span class="keyword">NAT:</span> Network Address Translation – maps private IPs to a public IP.</li>
+          <li><span class="keyword">ARP:</span> Address Resolution Protocol – maps IP addresses to MAC addresses on a LAN.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Name resolution:</span> How DNS is used in everyday network operations.</li>
+          <li><span class="topic">Address assignment:</span> DHCP’s role in handing out IP addresses.</li>
+          <li><span class="topic">Connectivity checks:</span> Using <code>ping</code> and <code>traceroute</code> to test paths and latency.</li>
+          <li><span class="topic">LAN vs WAN:</span> How ARP and NAT fit into local and internet-scale networking.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-networking-core-protocols">
+        <div class="room-title">
+          <h3>Networking Core Protocols</h3>
+          <span class="room-pill">TCP/IP details</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Take a closer look at the protocols that carry most traffic on the internet.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">TCP:</span> Reliable, connection-oriented transport protocol.</li>
+          <li><span class="keyword">UDP:</span> Connectionless transport protocol without delivery guarantees.</li>
+          <li><span class="keyword">Three-way handshake:</span> SYN, SYN-ACK, ACK sequence that establishes a TCP connection.</li>
+          <li><span class="keyword">ICMP:</span> Internet Control Message Protocol, used by tools like <code>ping</code>.</li>
+          <li><span class="keyword">Port scan (concept):</span> Probing ports to learn which services are listening on a host.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">TCP vs UDP:</span> Trade-offs between reliability and speed.</li>
+          <li><span class="topic">Connection setup:</span> How TCP uses handshakes and sequence numbers.</li>
+          <li><span class="topic">Core tools:</span> Basic use of tools that rely on these protocols.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-networking-secure-protocols">
+        <div class="room-title">
+          <h3>Networking Secure Protocols</h3>
+          <span class="room-pill">Secure transport</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn about secure alternatives to common insecure protocols.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">TLS:</span> Transport Layer Security – protocol providing encryption and integrity.</li>
+          <li><span class="keyword">HTTPS:</span> HTTP over TLS.</li>
+          <li><span class="keyword">SSH:</span> Secure remote login protocol.</li>
+          <li><span class="keyword">SFTP/FTPS:</span> Secure file transfer mechanisms.</li>
+          <li><span class="keyword">Insecure protocol:</span> Protocol that sends data in clear text (e.g., HTTP, Telnet, FTP).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Insecure vs secure:</span> Why clear-text protocols are dangerous on untrusted networks.</li>
+          <li><span class="topic">TLS basics:</span> How encryption and certificates protect confidentiality and integrity.</li>
+          <li><span class="topic">Choosing secure options:</span> Replacing Telnet with SSH, HTTP with HTTPS, and so on.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-wireshark-basics">
+        <div class="room-title">
+          <h3>Wireshark: The Basics</h3>
+          <span class="room-pill">Packet analysis</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn to capture and analyse network traffic with Wireshark.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Packet capture (pcap):</span> File format that stores captured network traffic.</li>
+          <li><span class="keyword">Filter:</span> Expression used to show only specific packets.</li>
+          <li><span class="keyword">Protocol dissector:</span> Wireshark component that interprets packet contents.</li>
+          <li><span class="keyword">Stream:</span> Reconstructed conversation between two endpoints.</li>
+          <li><span class="keyword">Interface:</span> Network adapter from which traffic is captured.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Capturing traffic:</span> Choosing an interface and starting/stopping captures.</li>
+          <li><span class="topic">Display filters:</span> Narrowing down traffic using filter syntax (e.g., <code>http</code>, <code>ip.addr==X</code>).</li>
+          <li><span class="topic">Inspecting packets:</span> Reading headers and payloads to understand conversations.</li>
+          <li><span class="topic">Security uses:</span> Spotting clear-text credentials, misconfigurations, and basic attacks.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-tcpdump-basics">
+        <div class="room-title">
+          <h3>Tcpdump: The Basics</h3>
+          <span class="room-pill">CLI packet capture</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use tcpdump from the command line to capture and inspect packets on Linux.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">tcpdump:</span> Command-line tool for capturing and displaying packets.</li>
+          <li><span class="keyword">BPF filter:</span> Berkeley Packet Filter syntax used to select traffic.</li>
+          <li><span class="keyword">Interface:</span> Network device being monitored (e.g., <code>eth0</code>).</li>
+          <li><span class="keyword">Snapshot length:</span> Amount of each packet captured.</li>
+          <li><span class="keyword">Ring buffer:</span> Rotating capture files to limit disk usage.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Basic capture commands:</span> Capturing traffic to screen or to pcap files.</li>
+          <li><span class="topic">Filters:</span> Using host, port, and protocol filters for targeted captures.</li>
+          <li><span class="topic">Integration:</span> Capturing with tcpdump and analysing in Wireshark.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-nmap-basics">
+        <div class="room-title">
+          <h3>Nmap: The Basics</h3>
+          <span class="room-pill">Port scanning</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn to use Nmap to discover hosts, open ports, and basic service information.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Port scan:</span> Systematic check of ports to see which are open.</li>
+          <li><span class="keyword">Host discovery:</span> Techniques used to find active hosts on a network.</li>
+          <li><span class="keyword">Service detection:</span> Nmap feature to identify service and version on open ports.</li>
+          <li><span class="keyword">Scan type:</span> Method Nmap uses (SYN scan, connect scan, etc.).</li>
+          <li><span class="keyword">Script scan:</span> Running NSE scripts for additional checks.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Basic Nmap usage:</span> Running simple scans to list open ports.</li>
+          <li><span class="topic">Scan options:</span> Choosing scan types, speed, and verbosity.</li>
+          <li><span class="topic">Interpreting results:</span> Understanding port states and identified services.</li>
+          <li><span class="topic">Ethics and safety:</span> Only scanning hosts you are authorised to test.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 6 -->
+    <section class="module" id="module-6">
+      <div class="module-header">Module 6</div>
+      <h2>Cryptography</h2>
+      <p class="tagline">Understand the basics of crypto, hashing, and password cracking tools.</p>
+
+      <div class="room" id="room-crypto-basics">
+        <div class="room-title">
+          <h3>Cryptography Basics</h3>
+          <span class="room-pill">Crypto foundations</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn core concepts used to protect confidentiality and integrity of data.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Plaintext:</span> Original readable data before encryption.</li>
+          <li><span class="keyword">Ciphertext:</span> Encrypted data that appears random.</li>
+          <li><span class="keyword">Key:</span> Secret value used by crypto algorithms to encrypt/decrypt data.</li>
+          <li><span class="keyword">Symmetric crypto:</span> Same key used for both encryption and decryption.</li>
+          <li><span class="keyword">Asymmetric crypto:</span> Uses a public and a private key pair.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Why cryptography matters:</span> Protects confidentiality and integrity of sensitive data.</li>
+          <li><span class="topic">Ciphers:</span> Algorithms that transform plaintext into ciphertext and back with the right key.</li>
+          <li><span class="topic">Mode of operation (high level):</span> How block ciphers are applied to larger messages.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-pk-crypto-basics">
+        <div class="room-title">
+          <h3>Public Key Cryptography Basics</h3>
+          <span class="room-pill">Public/private keys</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how public key cryptography enables encryption and signatures without sharing secrets directly.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Public key:</span> Key that can be shared openly for encryption or signature verification.</li>
+          <li><span class="keyword">Private key:</span> Secret key that must be protected and never shared.</li>
+          <li><span class="keyword">Key pair:</span> Matching public and private keys used together.</li>
+          <li><span class="keyword">Certificate:</span> Document that binds a public key to an identity, signed by a CA.</li>
+          <li><span class="keyword">PKI:</span> Public Key Infrastructure – system for managing keys and certificates.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Asymmetric crypto roles:</span> Encryption with public key, decryption with private key.</li>
+          <li><span class="topic">Digital signatures:</span> Proving origin and integrity of messages.</li>
+          <li><span class="topic">TLS connection (high level):</span> How public key crypto is used in establishing HTTPS.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-hashing-basics">
+        <div class="room-title">
+          <h3>Hashing Basics</h3>
+          <span class="room-pill">Integrity & passwords</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how cryptographic hash functions are used for integrity checks and secure password storage.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Hash function:</span> One-way function mapping input to a fixed-size output.</li>
+          <li><span class="keyword">Collision:</span> Two different inputs that produce the same hash value.</li>
+          <li><span class="keyword">Salt:</span> Random data added to passwords before hashing.</li>
+          <li><span class="keyword">Checksum:</span> Simple non-crypto integrity check value.</li>
+          <li><span class="keyword">Rainbow table:</span> Pre-computed table used to reverse hashes (if unsalted).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Hash properties:</span> Deterministic, quick to compute, hard to reverse, avalanche effect.</li>
+          <li><span class="topic">File integrity:</span> Checking downloads using hash values.</li>
+          <li><span class="topic">Password storage:</span> Storing salted password hashes instead of plaintext.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-john-basics">
+        <div class="room-title">
+          <h3>John the Ripper: The Basics</h3>
+          <span class="room-pill">Password cracking</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use John the Ripper to crack hashed passwords and understand common cracking workflows.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Wordlist:</span> List of candidate passwords used for guessing.</li>
+          <li><span class="keyword">Format:</span> Type of hash or password storage John needs to handle.</li>
+          <li><span class="keyword">Rule:</span> Transformation applied to wordlist entries (e.g., adding numbers).</li>
+          <li><span class="keyword">Brute force:</span> Trying all possible passwords within certain constraints.</li>
+          <li><span class="keyword">Mask attack:</span> Cracking strategy that follows a pattern (e.g., four digits).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Hash formats:</span> Identifying hash types and choosing the right cracking mode.</li>
+          <li><span class="topic">Using wordlists:</span> Feeding common-password lists to John.</li>
+          <li><span class="topic">Rules and masks:</span> Improving effectiveness beyond plain wordlists.</li>
+          <li><span class="topic">Ethical use:</span> Only cracking hashes in lab environments or with explicit permission.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 7 -->
+    <section class="module" id="module-7">
+      <div class="module-header">Module 7</div>
+      <h2>Exploitation Basics</h2>
+      <p class="tagline">Learn how real-world exploits and Metasploit work in a controlled lab environment.</p>
+
+      <div class="room" id="room-moniker-link">
+        <div class="room-title">
+          <h3>Moniker Link (CVE-2024-21413)</h3>
+          <span class="room-pill">Real exploit example</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand a modern Outlook vulnerability (Moniker Link) and how exploits are built and tested safely.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">CVE:</span> Common Vulnerabilities and Exposures – unique ID for a publicly disclosed vulnerability.</li>
+          <li><span class="keyword">Exploit chain:</span> Sequence of steps or bugs combined to achieve impact.</li>
+          <li><span class="keyword">Remote code execution (RCE):</span> Ability for an attacker to run code on a target system remotely.</li>
+          <li><span class="keyword">Patch:</span> Update that fixes a vulnerability.</li>
+          <li><span class="keyword">Proof of concept (PoC):</span> Demonstration that a vulnerability can be triggered.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Vulnerability context:</span> How Moniker Link affects Outlook and what conditions are required.</li>
+          <li><span class="topic">Exploit workflow:</span> Setting up lab environment, triggering the exploit, and observing impact.</li>
+          <li><span class="topic">Defence view:</span> Importance of patching and monitoring for exploit indicators.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-metasploit-intro">
+        <div class="room-title">
+          <h3>Metasploit: Introduction</h3>
+          <span class="room-pill">Metasploit basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn what Metasploit is and how its modules are organised.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Metasploit:</span> Popular exploitation framework used for developing and executing exploits.</li>
+          <li><span class="keyword">Module:</span> Component in Metasploit (exploit, payload, auxiliary, post, etc.).</li>
+          <li><span class="keyword">Payload:</span> Code that runs once an exploit succeeds (e.g., a shell).</li>
+          <li><span class="keyword">Auxiliary module:</span> Module that performs scanning or other non-exploit tasks.</li>
+          <li><span class="keyword">msfconsole:</span> Main Metasploit command-line interface.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Framework structure:</span> Types of modules and how they are used together.</li>
+          <li><span class="topic">Basic workflow:</span> Searching for modules, setting options, and running exploits.</li>
+          <li><span class="topic">Safe usage:</span> Running Metasploit only against lab targets or with explicit permission.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-metasploit-exploitation">
+        <div class="room-title">
+          <h3>Metasploit: Exploitation</h3>
+          <span class="room-pill">Running exploits</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Metasploit to exploit a vulnerable target and gain a foothold.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Exploit module:</span> Code in Metasploit that triggers a specific vulnerability.</li>
+          <li><span class="keyword">Target:</span> Configuration representing a specific OS or application version.</li>
+          <li><span class="keyword">LHOST/LPORT:</span> Local host and port Metasploit uses for callbacks.</li>
+          <li><span class="keyword">Session:</span> Established connection resulting from a successful exploit.</li>
+          <li><span class="keyword">Listener:</span> Component waiting for connection from a payload.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Module selection:</span> Choosing appropriate exploit and payload for the target.</li>
+          <li><span class="topic">Configuration:</span> Setting RHOST, RPORT, LHOST, LPORT, and other options.</li>
+          <li><span class="topic">Execution and verification:</span> Running the exploit and confirming shell access.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-metasploit-meterpreter">
+        <div class="room-title">
+          <h3>Metasploit: Meterpreter</h3>
+          <span class="room-pill">Post-exploitation</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn what Meterpreter is and how to use it for post-exploitation tasks.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Meterpreter:</span> Advanced Metasploit payload with interactive post-exploitation capabilities.</li>
+          <li><span class="keyword">Channel:</span> Logical connection within a Meterpreter session (e.g., shell, file transfer).</li>
+          <li><span class="keyword">Post module:</span> Metasploit module used after exploitation (e.g., privilege escalation checks).</li>
+          <li><span class="keyword">Pivoting:</span> Using a compromised host to reach new network segments.</li>
+          <li><span class="keyword">Persistence (high level):</span> Techniques to maintain access over time.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Meterpreter capabilities:</span> File system access, process control, keylogging, and more.</li>
+          <li><span class="topic">Post-exploitation workflow:</span> Enumerating system info, credentials, and network paths.</li>
+          <li><span class="topic">Ethics and scope:</span> Restricting post-exploitation to agreed scope and avoiding unnecessary damage.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-blue">
+        <div class="room-title">
+          <h3>Blue</h3>
+          <span class="room-pill">EternalBlue lab</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Exploit and understand the EternalBlue vulnerability on a lab Windows system using Metasploit.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">MS17-010:</span> Microsoft security bulletin for the SMBv1 vulnerability known as EternalBlue.</li>
+          <li><span class="keyword">SMBv1:</span> Older version of Server Message Block protocol vulnerable in MS17-010.</li>
+          <li><span class="keyword">Reverse shell:</span> Shell where the target connects back to the attacker.</li>
+          <li><span class="keyword">Listener:</span> Process waiting to accept incoming shell connections.</li>
+          <li><span class="keyword">Patch level:</span> State of applied security updates on a system.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Vulnerability details:</span> How EternalBlue works at a high level and which systems are affected.</li>
+          <li><span class="topic">Exploitation steps:</span> Using Metasploit to exploit MS17-010 and obtain a shell.</li>
+          <li><span class="topic">Mitigation:</span> Importance of patching and disabling SMBv1.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 8 -->
+    <section class="module" id="module-8">
+      <div class="module-header">Module 8</div>
+      <h2>Web Hacking</h2>
+      <p class="tagline">Learn web app basics, JavaScript, SQL, and the Burp Suite proxy.</p>
+
+      <div class="room" id="room-web-app-basics">
+        <div class="room-title">
+          <h3>Web Application Basics</h3>
+          <span class="room-pill">Web overview</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how web applications are structured and where common vulnerabilities appear.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Request:</span> HTTP message from client to server asking for a resource/action.</li>
+          <li><span class="keyword">Response:</span> HTTP message from server back to client with status and data.</li>
+          <li><span class="keyword">Session:</span> Ongoing interaction between user and application, often tracked by cookies.</li>
+          <li><span class="keyword">Input validation:</span> Checking and sanitising user input before processing.</li>
+          <li><span class="keyword">XSS (high level):</span> Cross-site scripting – injecting JavaScript into web pages seen by other users.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Client–server basics:</span> Browser sends requests, server responds with HTML/CSS/JS.</li>
+          <li><span class="topic">State management:</span> Cookies and sessions used to remember logged-in users.</li>
+          <li><span class="topic">Common flaws:</span> Injection, XSS, weak authentication, and insecure direct object references.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-js-essentials">
+        <div class="room-title">
+          <h3>JavaScript Essentials</h3>
+          <span class="room-pill">JS for security</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn JavaScript basics relevant to understanding front-end behaviour and web vulnerabilities.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">DOM:</span> Document Object Model – structured representation of the web page.</li>
+          <li><span class="keyword">Event handler:</span> Function that runs when an event occurs (click, submit, etc.).</li>
+          <li><span class="keyword">Inline script:</span> JavaScript inside HTML tags.</li>
+          <li><span class="keyword">Console:</span> Browser tool for logging and debugging JavaScript.</li>
+          <li><span class="keyword">Same-origin policy (high level):</span> Browser rule that limits how scripts from one origin can access another.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Language basics:</span> Variables, functions, and control flow in JavaScript.</li>
+          <li><span class="topic">DOM interaction:</span> Selecting and modifying elements to change the page.</li>
+          <li><span class="topic">Security relevance:</span> How XSS abuses JavaScript execution in the browser.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-sql-fundamentals">
+        <div class="room-title">
+          <h3>SQL Fundamentals</h3>
+          <span class="room-pill">Database basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how relational databases store data and how SQL queries work, as a base for SQL injection labs.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Table:</span> Structured set of rows and columns in a database.</li>
+          <li><span class="keyword">Primary key:</span> Unique identifier for rows in a table.</li>
+          <li><span class="keyword">Query:</span> SQL statement requesting data or changes.</li>
+          <li><span class="keyword">WHERE clause:</span> Part of a query that filters rows.</li>
+          <li><span class="keyword">Join (high level):</span> Combining data from multiple tables based on related columns.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Selecting data:</span> Using <code>SELECT</code> with filters and ordering.</li>
+          <li><span class="topic">Changing data:</span> Using <code>INSERT</code>, <code>UPDATE</code>, and <code>DELETE</code>.</li>
+          <li><span class="topic">Security concerns:</span> How unsanitised input can lead to SQL injection.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-burp-basics">
+        <div class="room-title">
+          <h3>Burp Suite: The Basics</h3>
+          <span class="room-pill">Web proxy</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Burp Suite as an intercepting proxy to inspect and modify web traffic.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Proxy:</span> System that sits between client and server and forwards requests/responses.</li>
+          <li><span class="keyword">Intercept:</span> Temporarily holding requests/responses so you can modify them.</li>
+          <li><span class="keyword">Repeater:</span> Burp tool to manually resend and edit requests.</li>
+          <li><span class="keyword">Intruder (high level):</span> Burp tool for automating attacks against parameters.</li>
+          <li><span class="keyword">Scope:</span> Definition of which targets Burp tools should operate on.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Proxy setup:</span> Configuring browser and Burp to proxy HTTP/HTTPS traffic.</li>
+          <li><span class="topic">Inspecting traffic:</span> Viewing requests and responses in Burp’s HTTP history.</li>
+          <li><span class="topic">Manual testing:</span> Using Repeater and basic Intruder usage for parameter tampering.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 9 -->
+    <section class="module" id="module-9">
+      <div class="module-header">Module 9</div>
+      <h2>Offensive Security Tooling</h2>
+      <p class="tagline">Get hands-on with common password, directory, and SQL exploitation tools.</p>
+
+      <div class="room" id="room-hydra">
+        <div class="room-title">
+          <h3>Hydra</h3>
+          <span class="room-pill">Brute forcing</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Hydra to perform password guessing attacks against network services.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Brute force:</span> Trying many passwords systematically until one works.</li>
+          <li><span class="keyword">Protocol module:</span> Hydra plugin for a specific service (SSH, HTTP, FTP, etc.).</li>
+          <li><span class="keyword">Login form:</span> Web page where users enter credentials.</li>
+          <li><span class="keyword">Rate limiting:</span> Restrictions that slow or block repeated login attempts.</li>
+          <li><span class="keyword">Account lockout:</span> Mechanism that disables accounts after too many failures.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Hydra command syntax:</span> Setting target, service, usernames, and password wordlists.</li>
+          <li><span class="topic">Target selection:</span> Focusing on specific services like SSH or HTTP.</li>
+          <li><span class="topic">Ethical limits:</span> Avoiding denial of service and only attacking lab targets.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-gobuster-basics">
+        <div class="room-title">
+          <h3>Gobuster: The Basics</h3>
+          <span class="room-pill">Content discovery</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Gobuster to brute-force directories, files, and DNS subdomains on web servers.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Directory brute forcing:</span> Trying many path names to discover hidden resources.</li>
+          <li><span class="keyword">Wordlist:</span> List of potential directory/file names.</li>
+          <li><span class="keyword">Status code:</span> HTTP code returned (e.g., 200, 403, 404).</li>
+          <li><span class="keyword">Subdomain brute forcing:</span> Guessing subdomain names (e.g., admin.example.com).</li>
+          <li><span class="keyword">Virtual host:</span> Name-based hosting of multiple sites on one IP.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Modes of Gobuster:</span> Directory, DNS, and virtual host discovery.</li>
+          <li><span class="topic">Interpreting results:</span> Using status codes and response length to identify real hits.</li>
+          <li><span class="topic">Use in web hacking:</span> Discovering admin panels, backups, and hidden functionality.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-shells-overview">
+        <div class="room-title">
+          <h3>Shells Overview</h3>
+          <span class="room-pill">Reverse & bind shells</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand different types of shells and how attackers get command execution on targets.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Bind shell:</span> Target opens a port and waits for attacker to connect.</li>
+          <li><span class="keyword">Reverse shell:</span> Target connects back to attacker-controlled listener.</li>
+          <li><span class="keyword">TTY:</span> Teletype – terminal environment; full TTY improves usability of shells.</li>
+          <li><span class="keyword">Web shell:</span> Script uploaded to a web server to run commands.</li>
+          <li><span class="keyword">Stager:</span> Small initial payload that pulls down a larger shell.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Shell delivery:</span> How different shells are established (reverse vs bind).</li>
+          <li><span class="topic">Shell upgrading:</span> Improving basic shells into stable, interactive ones.</li>
+          <li><span class="topic">Operational safety:</span> Keeping shells within scope and under control.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-sqlmap-basics">
+        <div class="room-title">
+          <h3>SQLMap: The Basics</h3>
+          <span class="room-pill">Automated SQLi</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use sqlmap to detect and exploit SQL injection vulnerabilities automatically.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SQL injection:</span> Injecting SQL into queries through user-controlled input.</li>
+          <li><span class="keyword">Parameter:</span> Input field or URL parameter that ends up in a query.</li>
+          <li><span class="keyword">DBMS:</span> Database Management System (MySQL, PostgreSQL, MSSQL, etc.).</li>
+          <li><span class="keyword">Banner:</span> Version string returned by the database.</li>
+          <li><span class="keyword">Dump:</span> Exporting database tables or specific data.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Targeting parameters:</span> Pointing sqlmap at vulnerable URLs or forms.</li>
+          <li><span class="topic">Detection phases:</span> How sqlmap tests for presence and type of SQL injection.</li>
+          <li><span class="topic">Data extraction:</span> Enumerating databases, tables, and dumping data.</li>
+          <li><span class="topic">Safety controls:</span> Using risk/level options and obeying legal/ethical boundaries.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 10 -->
+    <section class="module" id="module-10">
+      <div class="module-header">Module 10</div>
+      <h2>Defensive Security</h2>
+      <p class="tagline">Understand SOC work, forensics, incident response, and logging.</p>
+
+      <div class="room" id="room-defsec-intro-2">
+        <div class="room-title">
+          <h3>Defensive Security Intro</h3>
+          <span class="room-pill">Defence overview</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Revisit defensive security with more focus on tools and day-to-day operations.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SOC:</span> Security Operations Center – team handling monitoring and incidents.</li>
+          <li><span class="keyword">Playbook:</span> Defined process for responding to a particular alert type.</li>
+          <li><span class="keyword">Runbook:</span> Step-by-step technical guide for analysts.</li>
+          <li><span class="keyword">Use case:</span> Specific detection scenario implemented in tools.</li>
+          <li><span class="keyword">TTPs:</span> Tactics, Techniques, and Procedures used by attackers.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Blue team functions:</span> Monitoring, detection, response, and continuous improvement.</li>
+          <li><span class="topic">People and process:</span> Why good procedures matter as much as tools.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-soc-fundamentals">
+        <div class="room-title">
+          <h3>SOC Fundamentals</h3>
+          <span class="room-pill">SOC operations</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how a SOC is structured and how analysts handle alerts.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Tier 1/2/3 analyst:</span> Levels of SOC analysts with increasing complexity.</li>
+          <li><span class="keyword">Queue:</span> List of alerts waiting for investigation.</li>
+          <li><span class="keyword">Escalation:</span> Passing an incident to a higher tier or different team.</li>
+          <li><span class="keyword">SLAs:</span> Service Level Agreements defining response timelines.</li>
+          <li><span class="keyword">Playbook:</span> Standard approach to specific incident types.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">SOC structure:</span> Roles of analysts, leads, and incident responders.</li>
+          <li><span class="topic">Alert handling:</span> Triage, enrichment, and decision-making.</li>
+          <li><span class="topic">Metrics:</span> Measuring SOC performance (MTTD, MTTR, etc.).</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-df-fundamentals">
+        <div class="room-title">
+          <h3>Digital Forensics Fundamentals</h3>
+          <span class="room-pill">Forensics basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn basic principles of acquiring and analysing digital evidence.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Chain of custody:</span> Documentation of who handled evidence and when.</li>
+          <li><span class="keyword">Acquisition:</span> Process of creating a forensic copy of data.</li>
+          <li><span class="keyword">Imaging:</span> Bit-for-bit copy of a storage device.</li>
+          <li><span class="keyword">Timeline:</span> Reconstructed sequence of events from artefacts.</li>
+          <li><span class="keyword">Artefact:</span> Piece of data that can provide evidence (logs, files, registry keys).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Forensic principles:</span> Integrity, repeatability, and documentation.</li>
+          <li><span class="topic">Types of artefacts:</span> Files, logs, memory, and network captures.</li>
+          <li><span class="topic">Basic workflows:</span> Acquiring evidence, verifying hashes, performing initial analysis.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-ir-fundamentals">
+        <div class="room-title">
+          <h3>Incident Response Fundamentals</h3>
+          <span class="room-pill">IR process</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand the phases and tasks in incident response.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Playbook:</span> Pre-defined response steps for a common incident type.</li>
+          <li><span class="keyword">Containment:</span> Actions that limit the spread and impact of an incident.</li>
+          <li><span class="keyword">Eradication:</span> Removing attacker access and malicious artefacts.</li>
+          <li><span class="keyword">Recovery:</span> Restoring systems to normal operation.</li>
+          <li><span class="keyword">Post-incident review:</span> Meeting to learn from the incident and improve processes.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">IR lifecycle:</span> Preparation, identification, containment, eradication, recovery, lessons learned.</li>
+          <li><span class="topic">Coordination:</span> Communication with stakeholders and record-keeping during incidents.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-logs-fundamentals">
+        <div class="room-title">
+          <h3>Logs Fundamentals</h3>
+          <span class="room-pill">Logging basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand what logs are, where they come from, and how they support detection and forensics.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Log source:</span> System or application that generates log entries.</li>
+          <li><span class="keyword">Event:</span> Single log message describing an action or state change.</li>
+          <li><span class="keyword">Log level:</span> Severity or category of a log (info, warning, error, etc.).</li>
+          <li><span class="keyword">Retention:</span> How long logs are stored.</li>
+          <li><span class="keyword">Normalization:</span> Converting logs from many formats into a common schema.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Log types:</span> System, application, security, network, and cloud logs.</li>
+          <li><span class="topic">Centralisation:</span> Sending logs to SIEM or log management platforms.</li>
+          <li><span class="topic">Detection and forensics:</span> Using logs to detect threats and reconstruct incidents.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 11 -->
+    <section class="module" id="module-11">
+      <div class="module-header">Module 11</div>
+      <h2>Security Solutions</h2>
+      <p class="tagline">Learn key defensive technologies: SIEM, firewalls, IDS, and vulnerability scanners.</p>
+
+      <div class="room" id="room-siem-intro">
+        <div class="room-title">
+          <h3>Introduction to SIEM</h3>
+          <span class="room-pill">SIEM basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand what a SIEM does and how it helps security teams detect threats.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SIEM:</span> Security Information and Event Management platform.</li>
+          <li><span class="keyword">Correlation rule:</span> Logic that combines events into meaningful alerts.</li>
+          <li><span class="keyword">Use case:</span> Specific scenario the SIEM is designed to detect.</li>
+          <li><span class="keyword">Ingestion:</span> Process of collecting and storing logs in the SIEM.</li>
+          <li><span class="keyword">Dashboard:</span> Visual view of security metrics and alerts.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Log aggregation:</span> Centralising data from many sources.</li>
+          <li><span class="topic">Detection logic:</span> Building and tuning rules to reduce false positives.</li>
+          <li><span class="topic">SOC workflow:</span> How analysts use SIEM dashboards and alerts.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-firewall-fundamentals">
+        <div class="room-title">
+          <h3>Firewall Fundamentals</h3>
+          <span class="room-pill">Network filtering</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how firewalls control network traffic and enforce policies.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Rule:</span> Firewall configuration line defining allowed/blocked traffic.</li>
+          <li><span class="keyword">Stateful inspection:</span> Tracking connection state to make filtering decisions.</li>
+          <li><span class="keyword">ACL:</span> Access Control List – ordered list of permit/deny entries.</li>
+          <li><span class="keyword">DMZ:</span> Demilitarised Zone – network segment exposed to the internet.</li>
+          <li><span class="keyword">Policy:</span> Documented firewall rules and guidelines.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Firewall types:</span> Host-based vs network firewalls, next-gen features.</li>
+          <li><span class="topic">Rule design:</span> Least privilege and default deny approaches.</li>
+          <li><span class="topic">Placement:</span> Where to place firewalls in an architecture for maximum benefit.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-ids-fundamentals">
+        <div class="room-title">
+          <h3>IDS Fundamentals</h3>
+          <span class="room-pill">Intrusion detection</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how Intrusion Detection Systems spot malicious activity in network or host data.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">IDS:</span> Intrusion Detection System – monitors for suspicious activity.</li>
+          <li><span class="keyword">IPS:</span> Intrusion Prevention System – can actively block malicious traffic.</li>
+          <li><span class="keyword">Signature:</span> Pattern describing known malicious behaviour.</li>
+          <li><span class="keyword">Anomaly detection:</span> Identifying deviations from normal behaviour.</li>
+          <li><span class="keyword">False positive:</span> Benign activity incorrectly flagged as malicious.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">IDS vs IPS:</span> Detection-only vs inline blocking.</li>
+          <li><span class="topic">Data sources:</span> Network traffic vs host logs/events.</li>
+          <li><span class="topic">Tuning:</span> Adjusting signatures and thresholds to reduce noise.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-vuln-scanner-overview">
+        <div class="room-title">
+          <h3>Vulnerability Scanner Overview</h3>
+          <span class="room-pill">Finding weaknesses</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how vulnerability scanners discover and report weaknesses in systems and applications.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Asset:</span> System, application, or device being scanned.</li>
+          <li><span class="keyword">Scan profile:</span> Set of checks or plugins to run during a scan.</li>
+          <li><span class="keyword">Authenticated scan:</span> Scan that uses credentials to log in to targets.</li>
+          <li><span class="keyword">False positive:</span> Reported issue that is not actually a vulnerability.</li>
+          <li><span class="keyword">Remediation:</span> Steps to fix a reported vulnerability.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">How scanners work:</span> Fingerprinting systems, checking versions, and matching against vulnerability databases.</li>
+          <li><span class="topic">Scan planning:</span> Choosing targets, windows, and profiles.</li>
+          <li><span class="topic">Using results:</span> Prioritising and tracking remediation.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 12 -->
+    <section class="module" id="module-12">
+      <div class="module-header">Module 12</div>
+      <h2>Defensive Security Tooling</h2>
+      <p class="tagline">Explore practical tools for analysis, malware triage, and reverse engineering workflows.</p>
+
+      <div class="room" id="room-cyberchef-basics">
+        <div class="room-title">
+          <h3>CyberChef: The Basics</h3>
+          <span class="room-pill">Data transformations</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use CyberChef to quickly decode, encode, and transform data in investigations.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Recipe:</span> Sequence of operations applied to input data.</li>
+          <li><span class="keyword">Operation:</span> Single transformation (e.g., Base64 decode, XOR, regex).</li>
+          <li><span class="keyword">Magic:</span> CyberChef feature that guesses appropriate operations.</li>
+          <li><span class="keyword">Input/Output panes:</span> Areas where you paste raw data and see results.</li>
+          <li><span class="keyword">Bookmark:</span> Saved recipe for later reuse.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Common encodings:</span> Base64, hex, URL encoding, and simple ciphers.</li>
+          <li><span class="topic">Building recipes:</span> Chaining operations to handle complex transformations.</li>
+          <li><span class="topic">Use cases:</span> Decoding payloads, de-obfuscating strings, converting formats.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-capa-basics">
+        <div class="room-title">
+          <h3>CAPA: The Basics</h3>
+          <span class="room-pill">Malware capabilities</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use capa to automatically identify capabilities in executable files (especially malware).</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Static analysis:</span> Inspecting code/binaries without executing them.</li>
+          <li><span class="keyword">Rule:</span> Pattern used by capa to detect behaviour.</li>
+          <li><span class="keyword">Capability:</span> High-level behaviour (e.g., keylogging, C2 communication).</li>
+          <li><span class="keyword">Sample:</span> The file being analysed.</li>
+          <li><span class="keyword">Disassembly:</span> Converting machine code into human-readable instructions.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Running capa:</span> Pointing capa at samples and reading output.</li>
+          <li><span class="topic">Interpreting results:</span> Understanding detected capabilities and their security impact.</li>
+          <li><span class="topic">Workflow fit:</span> Using capa early in malware triage.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-remnux-start">
+        <div class="room-title">
+          <h3>REMnux: Getting Started</h3>
+          <span class="room-pill">Malware lab</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Introduce the REMnux Linux distribution for malware analysis and its key tools.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">REMnux:</span> Linux distro preloaded with reverse engineering and malware analysis tools.</li>
+          <li><span class="keyword">Sandbox:</span> Isolated environment for safely analysing malware.</li>
+          <li><span class="keyword">Static vs dynamic analysis:</span> Looking at files vs watching them run.</li>
+          <li><span class="keyword">Snapshot:</span> Saved VM state to revert after experiments.</li>
+          <li><span class="keyword">Network isolation:</span> Preventing samples from reaching the internet during analysis.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Lab setup:</span> Creating safe analysis environments with VMs and snapshots.</li>
+          <li><span class="topic">Tooling overview:</span> Common REMnux tools for unpacking, de-obfuscation, and network simulation.</li>
+          <li><span class="topic">Safety practices:</span> Avoiding accidental infection of host systems.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-flarevm-tools">
+        <div class="room-title">
+          <h3>FlareVM: Arsenal of Tools</h3>
+          <span class="room-pill">Windows RE lab</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn what FlareVM is and how it provides a Windows-based reverse engineering toolkit.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">FlareVM:</span> Windows security distribution with pre-installed reverse engineering tools.</li>
+          <li><span class="keyword">Debugger:</span> Tool that lets you run code step-by-step.</li>
+          <li><span class="keyword">Disassembler:</span> Tool that converts binary code into assembly.</li>
+          <li><span class="keyword">PE file:</span> Portable Executable – Windows binary format.</li>
+          <li><span class="keyword">Snapshot:</span> VM save state used before risky analysis.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Toolkit overview:</span> Core tools included (IDA-like tools, debuggers, PE viewers).</li>
+          <li><span class="topic">Workflow:</span> Opening samples, setting breakpoints, and observing behaviour.</li>
+          <li><span class="topic">Defensive value:</span> Understanding malware internals to write better detections.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 13 -->
+    <section class="module" id="module-13">
+      <div class="module-header">Module 13</div>
+      <h2>Build Your Cyber Security Career</h2>
+      <p class="tagline">Solidify your foundations and understand how training translates into impact.</p>
+
+      <div class="room" id="room-security-principles">
+        <div class="room-title">
+          <h3>Security Principles</h3>
+          <span class="room-pill">Core principles</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn the foundational principles that guide secure system design and operations.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Least privilege:</span> Giving entities only the access they need.</li>
+          <li><span class="keyword">Defence-in-depth:</span> Using multiple layers of security controls.</li>
+          <li><span class="keyword">Fail secure:</span> Systems failing in a way that preserves security.</li>
+          <li><span class="keyword">Separation of duties:</span> Splitting critical tasks among multiple people.</li>
+          <li><span class="keyword">Security by design:</span> Building security into systems from the start.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">High-level principles:</span> Using core ideas like least privilege to evaluate designs.</li>
+          <li><span class="topic">Practical application:</span> How principles map to everyday decisions (access, logging, updates).</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-careers-cyber-2">
+        <div class="room-title">
+          <h3>Careers in Cyber</h3>
+          <span class="room-pill">Career mapping</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Connect your learning in this path to specific offensive and defensive career options.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Role:</span> Specific job function (SOC analyst, pentester, etc.).</li>
+          <li><span class="keyword">Roadmap:</span> Ordered plan of learning and experience steps.</li>
+          <li><span class="keyword">Portfolio:</span> Collection of labs, writeups, and projects demonstrating skills.</li>
+          <li><span class="keyword">Soft skills:</span> Communication, teamwork, and critical thinking skills.</li>
+          <li><span class="keyword">Specialisation:</span> Focusing deeply on one area (e.g., web, cloud, DFIR).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Offensive vs defensive careers:</span> How this path feeds into each.</li>
+          <li><span class="topic">Proving competence:</span> Certifications, labs, and open-source contributions.</li>
+          <li><span class="topic">Continuous learning:</span> Importance of staying updated in a fast-moving field.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-training-impact">
+        <div class="room-title">
+          <h3>Training Impact on Teams</h3>
+          <span class="room-pill">Business value</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how individual training improves overall team and organisational security.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Maturity:</span> How advanced an organisation’s security capabilities are.</li>
+          <li><span class="keyword">Knowledge transfer:</span> Sharing what you learn with teammates.</li>
+          <li><span class="keyword">Metrics:</span> Numbers used to measure improvements (reduced incidents, faster response).</li>
+          <li><span class="keyword">Culture:</span> Shared attitudes and behaviours around security.</li>
+          <li><span class="keyword">Upskilling:</span> Raising skill level through targeted training.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">From individual to team:</span> How one person’s skills raise team capability.</li>
+          <li><span class="topic">Investing in learning:</span> Why organisations support training and labs like this path.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 14 -->
+    <section class="module" id="module-14">
+      <div class="module-header">Module 14</div>
+      <h2>OWASP Top 10 (2025)</h2>
+      <p class="tagline">Connect your web hacking knowledge to OWASP’s 2025 Top 10 risk categories.</p>
+
+      <div class="room" id="room-owasp-iaaa-failures">
+        <div class="room-title">
+          <h3>OWASP Top 10 2025: IAAA Failures</h3>
+          <span class="room-pill">Identity & auth failures</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand failures in identification, authentication, authorisation, and accountability and how they map to OWASP 2025 categories like Broken Access Control.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Identification:</span> Knowing who a user claims to be.</li>
+          <li><span class="keyword">Authentication:</span> Verifying that the user is who they claim (passwords, MFA).</li>
+          <li><span class="keyword">Authorisation:</span> Deciding what an authenticated user is allowed to do.</li>
+          <li><span class="keyword">Accountability:</span> Being able to trace actions back to specific users.</li>
+          <li><span class="keyword">Broken access control:</span> OWASP category where users can act outside their intended permissions.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">IAAA concepts:</span> How these four pillars combine to secure user interactions.</li>
+          <li><span class="topic">Common failures:</span> Missing access checks, weak session handling, and shared accounts.</li>
+          <li><span class="topic">OWASP mapping:</span> Relationship to OWASP 2025 risks like Broken Access Control.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-owasp-design-flaws">
+        <div class="room-title">
+          <h3>OWASP Top 10 2025: Application Design Flaws</h3>
+          <span class="room-pill">Insecure design</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Recognise high-level design mistakes that lead to vulnerabilities, aligning with OWASP 2025’s focus on insecure design.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Threat modelling:</span> Systematically identifying potential threats and weaknesses before building.</li>
+          <li><span class="keyword">Abuse case:</span> Scenario describing how a feature can be misused.</li>
+          <li><span class="keyword">Security requirement:</span> Explicit statement of a security need (e.g., “all actions must be logged”).</li>
+          <li><span class="keyword">Insecure design:</span> OWASP category focusing on flaws in architecture and design.</li>
+          <li><span class="keyword">Security control:</span> Mechanism that reduces risk (authentication, rate limiting, etc.).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Design vs implementation:</span> Many issues originate from missing controls in the design itself.</li>
+          <li><span class="topic">Examples:</span> No rate limiting, missing logging, or insecure default workflows.</li>
+          <li><span class="topic">OWASP mapping:</span> How insecure design is emphasised in the 2025 Top 10.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-owasp-insecure-data-handling">
+        <div class="room-title">
+          <h3>OWASP Top 10 2025: Insecure Data Handling</h3>
+          <span class="room-pill">Data protection</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand common failures in protecting data at rest and in transit, and how they relate to OWASP categories such as Cryptographic Failures.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Data at rest:</span> Data stored on disk or backups.</li>
+          <li><span class="keyword">Data in transit:</span> Data moving across networks.</li>
+          <li><span class="keyword">Sensitive data:</span> Information that requires strong protection (credentials, PII, financial data).</li>
+          <li><span class="keyword">Cryptographic failure:</span> OWASP category involving broken or missing crypto protections.</li>
+          <li><span class="keyword">Data minimisation:</span> Principle of collecting and storing only what is necessary.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Data classification:</span> Identifying which data requires which level of protection.</li>
+          <li><span class="topic">Protection measures:</span> Encryption, tokenisation, masking, and secure storage.</li>
+          <li><span class="topic">OWASP mapping:</span> Links to OWASP 2025 cryptographic and data-handling categories.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+  </main>
+</body>
+</html>

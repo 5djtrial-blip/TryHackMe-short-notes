@@ -1,0 +1,1647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SOC Level 1 Path – Full Keywords & Key Concepts</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.6; margin: 0; padding: 2rem 1rem 4rem; background: #060b14; color: #e2e8f0; }
+    main { max-width: 1050px; margin: 0 auto; background: rgba(15, 23, 42, 0.96); padding: 2rem 2.5rem; box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35); border: 1px solid rgba(148, 163, 184, 0.14); border-radius: 18px; }
+    h1, h2, h3 { color: #f8fafc; margin-top: 1.6rem; }
+    h1 { margin-top: 0; font-size: 2rem; }
+    h2 { border-bottom: 2px solid rgba(148, 163, 184, 0.18); padding-bottom: 0.25rem; }
+    h3 { margin-bottom: 0.4rem; margin-top: 0.4rem; font-size: larger; color: #7dd3fc;}
+    p { margin: 0.4rem 0 0.6rem; color: #cbd5e1; }
+    .module { margin-top: 2rem; }
+    .module-header { font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.08em; color: #94a3b8; margin-bottom: 0.3rem; }
+    .room { margin-top: 1.2rem; padding: 1rem 1.1rem 1rem; border-left: 3px solid rgba(56, 189, 248, 0.35); background: rgba(15, 23, 42, 0.78); border-radius: 10px; }
+    .room-title { display: flex; justify-content: space-between; align-items: baseline; gap: 0.8rem; }
+    .room-pill { font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: rgba(56, 189, 248, 0.16); color: #7dd3fc; white-space: nowrap; }
+    .section-label { font-weight: 600; margin-top: 0.4rem; color: #cbd5e1; }
+    ul { margin: 0.3rem 0 0.4rem 1.3rem; padding: 0; }
+    li { margin: 0.15rem 0; }
+    .topic { font-weight: 600; }
+    .keyword { font-weight: 600; }
+    .tagline { color: #94a3b8; font-size: 0.95rem; margin-bottom: 0.4rem; }
+    code { background: rgba(148, 163, 184, 0.12); padding: 0.12rem 0.28rem; border-radius: 0.35rem; color: #e2e8f0; }
+    .top-link { font-size: 0.8rem; text-align: right; margin-top: 0.2rem; }
+    .top-link a { color: #7dd3fc; text-decoration: none; }
+    .top-link a:hover { text-decoration: underline; }
+    .meta { font-size: 0.85rem; color: #94a3b8; margin-bottom: 0.6rem; }
+    .intro-box { padding: 0.9rem 1rem; background: rgba(56, 189, 248, 0.08); border-radius: 10px; border: 1px solid rgba(56, 189, 248, 0.2); margin-bottom: 1rem; }
+    @media (max-width: 720px) {
+      main { padding: 1.4rem 1.1rem 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 id="top">SOC Level 1 Path – Full Keywords & Key Concepts</h1>
+
+    <div class="intro-box">
+      <p>Before starting a room, read its <strong>Keywords to know</strong> so unfamiliar SOC terms are clear. While or after doing the room, use <strong>Key ideas from the room</strong> as a revision checklist to confirm you understand how to detect, triage, and investigate the scenarios covered.</p>
+    </div>
+
+    <!-- Module 1 -->
+    <section class="module" id="module-1">
+      <div class="module-header">Module 1</div>
+      <h2>Blue Team Introduction</h2>
+      <p class="tagline">Understand what a SOC is, what a Junior Security Analyst does, and how humans and systems become attack vectors.</p>
+
+      <div class="room" id="room-junior-analyst-intro">
+        <div class="room-title">
+          <h3>Junior Security Analyst Intro</h3>
+          <span class="room-pill">Role overview</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn what a Level 1 SOC analyst does day-to-day and how they fit into blue team operations.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SOC (Security Operations Center):</span> Central team that monitors, detects, and responds to security events.</li>
+          <li><span class="keyword">Tier 1 analyst:</span> Entry-level analyst focusing on initial alert triage and basic investigations.</li>
+          <li><span class="keyword">Playbook / runbook:</span> Pre-defined steps an analyst follows when handling a specific alert type.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">SOC mission:</span> Protect the organisation by turning raw telemetry into detections and coordinated responses.</li>
+          <li><span class="topic">Daily activities:</span> Reviewing alerts, querying SIEM/EDR, documenting findings, and escalating incidents.</li>
+          <li><span class="topic">Core skills:</span> Pattern recognition, curiosity, communication, and disciplined note‑taking.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-soc-role-blue-team">
+        <div class="room-title">
+          <h3>SOC Role in Blue Team</h3>
+          <span class="room-pill">Defensive hub</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> See how the SOC interacts with the rest of the blue team and supports wider security operations.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Blue team:</span> Defensive security functions across monitoring, engineering, and governance.</li>
+          <li><span class="keyword">Incident response (IR):</span> Formal process for handling security incidents from detection to recovery.</li>
+          <li><span class="keyword">Threat hunting:</span> Proactively searching for threats that have evaded existing detections.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">SOC as central node:</span> How SOC coordinates with IR, threat hunting, infrastructure, and application teams.</li>
+          <li><span class="topic">Feedback loops:</span> SOC findings improve detection rules, security controls, and architecture over time.</li>
+          <li><span class="topic">Service mindset:</span> SOC provides continuous monitoring as a service to the rest of the organisation.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-humans-attack-vectors">
+        <div class="room-title">
+          <h3>Humans as Attack Vectors</h3>
+          <span class="room-pill">Social engineering</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how attackers target people through social engineering and how SOCs detect and respond.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Social engineering:</span> Manipulating people into performing actions or revealing information.</li>
+          <li><span class="keyword">Phishing:</span> Fraudulent messages (often email) pretending to be from a trusted source.</li>
+          <li><span class="keyword">User awareness:</span> Training and campaigns to help staff recognise and report attacks.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Human attack surface:</span> Why employees and contractors are prime targets for attackers.</li>
+          <li><span class="topic">Common lures:</span> Fake invoices, HR communications, delivery notices, and security warnings.</li>
+          <li><span class="topic">SOC visibility:</span> Using email logs, endpoint telemetry, and user reports to spot social engineering.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-systems-attack-vectors">
+        <div class="room-title">
+          <h3>Systems as Attack Vectors</h3>
+          <span class="room-pill">Technical surface</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how misconfigurations, vulnerabilities, and exposed services become system-level attack paths.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Attack surface:</span> All ways an attacker can interact with systems and networks.</li>
+          <li><span class="keyword">Vulnerability:</span> Weakness in software, configuration, or design that can be exploited.</li>
+          <li><span class="keyword">Exploit:</span> Technique or code that takes advantage of a vulnerability.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">System weaknesses:</span> Unpatched services, weak credentials, open admin interfaces, and poor segmentation.</li>
+          <li><span class="topic">SOC detection role:</span> Using logs, alerts, and threat intel to detect exploitation attempts and compromises.</li>
+          <li><span class="topic">Collaboration:</span> SOC findings inform patching priorities and hardening efforts.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 2 -->
+    <section class="module" id="module-2">
+      <div class="module-header">Module 2</div>
+      <h2>SOC Team Internals</h2>
+      <p class="tagline">Learn how alerts are triaged, documented, measured, and how phishing fits into SOC workflows.</p>
+
+      <div class="room" id="room-soc-l1-triage">
+        <div class="room-title">
+          <h3>SOC L1 Alert Triage</h3>
+          <span class="room-pill">First-line analysis</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn a repeatable process for reviewing alerts, gathering context, and deciding what to do next.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Triage:</span> Quickly assessing alerts to determine priority and next steps.</li>
+          <li><span class="keyword">Disposition:</span> Final classification of an alert (true positive, false positive, benign, undetermined).</li>
+          <li><span class="keyword">Enrichment:</span> Adding extra context (asset info, user data, threat intel) to raw alerts.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Alert queue handling:</span> Working high‑severity and high‑value alerts first.</li>
+          <li><span class="topic">Investigation steps:</span> Checking related logs, host details, user behaviour, and external intel.</li>
+          <li><span class="topic">Decision-making:</span> When to close, escalate, or keep monitoring an alert.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-soc-l1-reporting">
+        <div class="room-title">
+          <h3>SOC L1 Alert Reporting</h3>
+          <span class="room-pill">Writing it up</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Practice writing clear, concise notes and tickets so others can understand and continue your work.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Ticket:</span> Record in the incident/case management system tracking an alert or incident.</li>
+          <li><span class="keyword">Summary:</span> Short description of what happened and why it matters.</li>
+          <li><span class="keyword">Evidence:</span> Logs, screenshots, pcap snippets and other artefacts supporting your conclusion.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Note quality:</span> Writing notes that someone else can pick up hours or days later.</li>
+          <li><span class="topic">Explaining risk:</span> Communicating impact, scope, and urgency in business‑friendly language.</li>
+          <li><span class="topic">Hand‑offs:</span> Providing enough context when escalating to Tier 2 or IR.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-soc-workbooks-lookups">
+        <div class="room-title">
+          <h3>SOC Workbooks and Lookups</h3>
+          <span class="room-pill">Guided investigations</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use investigation workbooks and lookup tables to standardise and speed up SOC analysis.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Workbook:</span> Structured checklist or template guiding an investigation.</li>
+          <li><span class="keyword">Lookup table:</span> Mapping that enriches events (e.g., IP → hostname or criticality).</li>
+          <li><span class="keyword">Context enrichment:</span> Adding asset/user/CTI context to raw logs during searches.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Consistency:</span> Workbooks ensure all analysts follow similar triage steps.</li>
+          <li><span class="topic">Lookups in SIEM:</span> Joining logs with CMDB, user directory, or threat intel sources.</li>
+          <li><span class="topic">Reducing misses:</span> Templates reduce the chance of skipping important checks.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-soc-metrics-objectives">
+        <div class="room-title">
+          <h3>SOC Metrics and Objectives</h3>
+          <span class="room-pill">Measuring performance</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn the key metrics a SOC tracks and how they relate to analyst performance and quality.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">MTTD:</span> Mean Time To Detect – time from attack start to detection.</li>
+          <li><span class="keyword">MTTR:</span> Mean Time To Respond/Recover – time from detection to containment/recovery.</li>
+          <li><span class="keyword">Coverage:</span> Percentage of important threats/use cases that have detections.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Why metrics matter:</span> Show whether the SOC is improving and where gaps exist.</li>
+          <li><span class="topic">Analyst impact:</span> Good triage and documentation directly improve MTTD/MTTR.</li>
+          <li><span class="topic">Balancing volume & quality:</span> Handling alert load while maintaining investigation depth.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-intro-phishing">
+        <div class="room-title">
+          <h3>Introduction to Phishing</h3>
+          <span class="room-pill">Phishing 101</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand phishing campaigns, lures, and basic SOC response patterns.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Lure:</span> Email or message content used to convince the victim (invoice, HR notice, etc.).</li>
+          <li><span class="keyword">Payload:</span> Malicious file, link, or form used to deliver malware or steal data.</li>
+          <li><span class="keyword">Spoofing:</span> Pretending to be another email address, domain, or brand.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Phishing lifecycle:</span> From initial email to click, credential theft, or malware execution.</li>
+          <li><span class="topic">Detection points:</span> Email gateway logs, endpoint alerts, and user reports.</li>
+          <li><span class="topic">SOC duties:</span> Analysing reported emails, blocking malicious indicators, and feeding into training.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 3 -->
+    <section class="module" id="module-3">
+      <div class="module-header">Module 3</div>
+      <h2>Core SOC Solutions</h2>
+      <p class="tagline">Get comfortable with EDR, SIEM (Splunk & Elastic), and SOAR – the core tooling of modern SOCs.</p>
+
+      <div class="room" id="room-intro-edr">
+        <div class="room-title">
+          <h3>Introduction to EDR</h3>
+          <span class="room-pill">Endpoint detection</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand what Endpoint Detection and Response solutions do and how SOC analysts use them.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">EDR:</span> Endpoint Detection and Response – monitors endpoints and enables response actions.</li>
+          <li><span class="keyword">Telemetry:</span> Process, file, and network events sent from agents to the EDR platform.</li>
+          <li><span class="keyword">Containment:</span> Isolating a host from the network to stop attacker movement.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Visibility:</span> EDR provides detailed insight into endpoint behaviour beyond traditional antivirus.</li>
+          <li><span class="topic">Alert triage:</span> Investigating suspicious processes, parent/child chains, and associated files.</li>
+          <li><span class="topic">Response actions:</span> Killing processes, quarantining files, or isolating endpoints during incidents.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-intro-siem">
+        <div class="room-title">
+          <h3>Introduction to SIEM</h3>
+          <span class="room-pill">Log aggregation</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how SIEM platforms collect, normalise, and correlate logs to generate alerts for SOC analysts.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SIEM:</span> Security Information and Event Management platform.</li>
+          <li><span class="keyword">Correlation rule:</span> Query that looks for attack patterns and creates alerts.</li>
+          <li><span class="keyword">Index:</span> Logical storage for ingested events.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Log sources:</span> Endpoint, network, application, and cloud logs feeding into the SIEM.</li>
+          <li><span class="topic">Detection content:</span> Use cases and correlation rules that implement detection logic.</li>
+          <li><span class="topic">Ad‑hoc searches:</span> Analysts using SIEM queries to investigate beyond alerts.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-splunk-basics">
+        <div class="room-title">
+          <h3>Splunk: The Basics</h3>
+          <span class="room-pill">Splunk SIEM</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Splunk search and dashboards to explore logs and investigate SOC alerts.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SPL:</span> Search Processing Language used in Splunk.</li>
+          <li><span class="keyword">Field:</span> Parsed part of an event (e.g., src_ip, dest_port).</li>
+          <li><span class="keyword">Time picker:</span> Control for selecting the time range of events.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Basic SPL patterns:</span> Filtering, stats, and time‑charting events.</li>
+          <li><span class="topic">Pivoting:</span> Moving from one indicator (IP, user, host) to related events.</li>
+          <li><span class="topic">Alert investigation:</span> Using searches to explain why a notable event fired.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-elastic-basics">
+        <div class="room-title">
+          <h3>Elastic Stack: The Basics</h3>
+          <span class="room-pill">Elastic Security</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Kibana and Elastic Security to investigate alerts and explore logs.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Index pattern:</span> Definition of which indices a search should cover.</li>
+          <li><span class="keyword">Detection rule:</span> Elastic Security rule that generates alerts.</li>
+          <li><span class="keyword">Timeline:</span> Kibana view for building and visualising event sequences.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Discover & Security apps:</span> Using Elastic for free‑form searches and SOC alerts.</li>
+          <li><span class="topic">Context gathering:</span> Enriching alerts with host, user, and network data.</li>
+          <li><span class="topic">Case management:</span> Grouping related alerts and evidence into cases.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-intro-soar">
+        <div class="room-title">
+          <h3>Introduction to SOAR</h3>
+          <span class="room-pill">Automation</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how SOAR platforms orchestrate tools and automate parts of incident response.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SOAR:</span> Security Orchestration, Automation, and Response platform.</li>
+          <li><span class="keyword">Playbook:</span> Automated workflow that chains actions across tools.</li>
+          <li><span class="keyword">Connector:</span> Integration between SOAR and another system’s API (SIEM, EDR, mail).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Why automate:</span> Reduce manual workload and make responses faster and more consistent.</li>
+          <li><span class="topic">Human‑in‑the‑loop:</span> Using approval steps for high‑impact actions (host isolation, blocking).</li>
+          <li><span class="topic">Common playbooks:</span> Enrichment, indicator blocking, ticket creation, and notifications.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 4 -->
+    <section class="module" id="module-4">
+      <div class="module-header">Module 4</div>
+      <h2>Cyber Defence Frameworks</h2>
+      <p class="tagline">Connect day-to-day SOC work to high-level attack and defence models.</p>
+
+      <div class="room" id="room-pyramid-of-pain">
+        <div class="room-title">
+          <h3>Pyramid Of Pain</h3>
+          <span class="room-pill">IOC difficulty</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand why some indicators are easy for attackers to change and others are painful to change.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">IOC (Indicator of Compromise):</span> Artefact that suggests malicious activity (hash, IP, domain, etc.).</li>
+          <li><span class="keyword">TTPs:</span> Tactics, Techniques, and Procedures used by attackers.</li>
+          <li><span class="keyword">Pyramid of Pain:</span> Model ranking IOC types by how hard they are for attackers to change.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Low‑level IOCs:</span> Hashes and IPs are easy for attackers to change, giving low defensive leverage.</li>
+          <li><span class="topic">High‑level IOCs:</span> TTP‑level detections are harder to evade and more resilient.</li>
+          <li><span class="topic">SOC strategy:</span> Aim to detect on higher levels of the pyramid where possible.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-cyber-kill-chain">
+        <div class="room-title">
+          <h3>Cyber Kill Chain</h3>
+          <span class="room-pill">Attack stages</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn the classic seven-stage Cyber Kill Chain model and where SOC detections fit.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Kill chain:</span> Ordered stages of an attack, from recon to actions on objectives.</li>
+          <li><span class="keyword">Reconnaissance:</span> Gathering information about targets.</li>
+          <li><span class="keyword">Actions on objectives:</span> Final attacker goals (exfiltration, destruction, etc.).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Seven stages:</span> Recon, Weaponisation, Delivery, Exploitation, Installation, C2, Actions on Objectives.</li>
+          <li><span class="topic">Detection points:</span> SOC can detect at multiple stages, not just after compromise.</li>
+          <li><span class="topic">Defence planning:</span> Mapping detections and controls to kill chain stages.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-unified-kill-chain">
+        <div class="room-title">
+          <h3>Unified Kill Chain</h3>
+          <span class="room-pill">Extended model</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> See how Unified Kill Chain extends the kill chain and ATT&CK views into a more detailed life cycle.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Unified Kill Chain:</span> Combined model covering initial access, persistence, lateral movement, and exfiltration.</li>
+          <li><span class="keyword">Lateral movement:</span> Attacker moving between systems inside a network.</li>
+          <li><span class="keyword">Privilege escalation:</span> Gaining higher‑level permissions.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">More detailed stages:</span> Captures persistence, privilege escalation, and lateral movement explicitly.</li>
+          <li><span class="topic">SOC mapping:</span> Align detections with each phase to limit attacker progress.</li>
+          <li><span class="topic">Complementary to ATT&CK:</span> Provides life‑cycle flow while ATT&CK focuses on techniques.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-mitre">
+        <div class="room-title">
+          <h3>MITRE</h3>
+          <span class="room-pill">ATT&CK framework</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn the basics of MITRE ATT&CK and how it helps structure detections and investigations.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">MITRE ATT&CK:</span> Knowledge base of adversary tactics and techniques.</li>
+          <li><span class="keyword">Tactic:</span> High-level attacker goal (e.g., Persistence, Exfiltration).</li>
+          <li><span class="keyword">Technique:</span> Specific way a tactic is achieved (e.g., T1059 Command and Scripting Interpreter).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Mapping detections:</span> Linking alerts and rules to ATT&CK techniques and tactics.</li>
+          <li><span class="topic">Coverage analysis:</span> Identifying which techniques are covered or missing.</li>
+          <li><span class="topic">Investigation aid:</span> Using ATT&CK to think about what an attacker may do next.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-summit">
+        <div class="room-title">
+          <h3>Summit</h3>
+          <span class="room-pill">High-level view</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Relate the various frameworks together and understand how they support SOC strategy.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Framework alignment:</span> Using multiple models (Kill Chain, ATT&CK, Pyramid of Pain) together.</li>
+          <li><span class="keyword">Defence strategy:</span> Plan that uses frameworks to prioritise controls and detections.</li>
+          <li><span class="keyword">Maturity:</span> How advanced and integrated an organisation’s defences are.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Complementary models:</span> Each framework offers a different lens on attacks and defence.</li>
+          <li><span class="topic">SOC roadmap:</span> Using frameworks to plan detection engineering and hunting priorities.</li>
+          <li><span class="topic">Communication:</span> Frameworks help explain risks and coverage to stakeholders.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-eviction">
+        <div class="room-title">
+          <h3>Eviction</h3>
+          <span class="room-pill">Kicking attackers out</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand how to plan and execute eviction – removing attackers without tipping them off prematurely.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Eviction:</span> Coordinated removal of attacker access across systems.</li>
+          <li><span class="keyword">Containment vs eviction:</span> Short‑term isolation vs full removal of footholds.</li>
+          <li><span class="keyword">Simultaneity:</span> Performing multiple actions at once so attackers cannot re‑establish easily.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Planning:</span> Identifying all known footholds and access paths before acting.</li>
+          <li><span class="topic">Coordinated actions:</span> Resetting credentials, killing C2 channels, and patching simultaneously.</li>
+          <li><span class="topic">Post‑eviction monitoring:</span> Watching for attempts to regain access.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 5 -->
+    <section class="module" id="module-5">
+      <div class="module-header">Module 5</div>
+      <h2>Phishing Analysis</h2>
+      <p class="tagline">Analyse real phishing emails, tools, and defences end-to-end.</p>
+
+      <div class="room" id="room-phishing-fundamentals">
+        <div class="room-title">
+          <h3>Phishing Analysis Fundamentals</h3>
+          <span class="room-pill">Phish basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn a structured process for analysing suspected phishing emails.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Header analysis:</span> Inspecting email headers (From, Received, SPF/DKIM/DMARC) for anomalies.</li>
+          <li><span class="keyword">Body analysis:</span> Looking at content, formatting, and links in the email.</li>
+          <li><span class="keyword">Sandbox:</span> Isolated environment for safely analysing attachments.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Step‑by‑step flow:</span> Headers → body → links → attachments → related logs.</li>
+          <li><span class="topic">Red flags:</span> Mismatched domains, urgent language, suspicious links or file types.</li>
+          <li><span class="topic">Documenting findings:</span> Recording indicators and risk assessment for each email.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-phishing-emails-in-action">
+        <div class="room-title">
+          <h3>Phishing Emails in Action</h3>
+          <span class="room-pill">Hands-on cases</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Apply the analysis process to multiple phishing examples and see different attacker styles.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Credential harvest:</span> Phish aiming to steal usernames and passwords.</li>
+          <li><span class="keyword">Attachment malware:</span> Emails delivering malicious documents or executables.</li>
+          <li><span class="keyword">Brand impersonation:</span> Copying logos and layout of real services.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Varied scenarios:</span> Recognising multiple phishing goals and patterns.</li>
+          <li><span class="topic">Link & landing page review:</span> Inspecting URLs and hosted pages safely.</li>
+          <li><span class="topic">Correlation:</span> Checking authentication logs and EDR for follow‑up activity.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-phishing-tools">
+        <div class="room-title">
+          <h3>Phishing Analysis Tools</h3>
+          <span class="room-pill">Toolbox</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use specialised tools to extract indicators and artefacts from phishing emails and attachments.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">URL decoder:</span> Tool for unwrapping obfuscated or encoded links.</li>
+          <li><span class="keyword">Sandbox service:</span> Automated analysis platform for attachments/URLs.</li>
+          <li><span class="keyword">Macro:</span> Script embedded in Office documents that can execute code.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Tool chaining:</span> Combining header analysis, URL tools, and sandboxes.</li>
+          <li><span class="topic">Indicator extraction:</span> Collecting domains, IPs, hashes, and file names.</li>
+          <li><span class="topic">SOC integration:</span> Feeding indicators to SIEM, EDR, and blocklists.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-phishing-prevention">
+        <div class="room-title">
+          <h3>Phishing Prevention</h3>
+          <span class="room-pill">Stopping phish</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand technical and human‑focused controls that reduce phishing risk.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SPF/DKIM/DMARC:</span> Email authentication mechanisms that fight spoofing.</li>
+          <li><span class="keyword">Secure email gateway:</span> Appliance/service that filters email.</li>
+          <li><span class="keyword">User training:</span> Regular education and phishing simulations.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Layered controls:</span> Technical filtering plus user awareness and strong authentication.</li>
+          <li><span class="topic">Reporting culture:</span> Making it easy for users to report suspicious emails.</li>
+          <li><span class="topic">Feedback loop:</span> Using real incidents to improve training and controls.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-greenholt-phish">
+        <div class="room-title">
+          <h3>The Greenholt Phish</h3>
+          <span class="room-pill">Case study 1</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Work through a full phishing investigation case (“Greenholt”) from email to containment.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Case study:</span> Realistic scenario used for training.</li>
+          <li><span class="keyword">Incident timeline:</span> Ordered view of what happened when.</li>
+          <li><span class="keyword">Root cause:</span> Underlying reason the incident was possible.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">End‑to‑end analysis:</span> From suspicious email to account and host investigation.</li>
+          <li><span class="topic">Communication:</span> Coordinating with users and IT during phishing incidents.</li>
+          <li><span class="topic">Learning outcomes:</span> Turning case findings into improved controls.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-snapped-phish">
+        <div class="room-title">
+          <h3>Snapped Phish-ing Line</h3>
+          <span class="room-pill">Case study 2</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Analyse another phishing scenario with different lures and infrastructure.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Look‑alike domain:</span> Domain visually similar to a legitimate one.</li>
+          <li><span class="keyword">Kit reuse:</span> Shared phishing templates used across campaigns.</li>
+          <li><span class="keyword">Takedown:</span> Working with providers to remove malicious infrastructure.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Comparative analysis:</span> Spotting patterns across multiple phishing incidents.</li>
+          <li><span class="topic">Infrastructure mapping:</span> Documenting domains, IPs, and hosting patterns.</li>
+          <li><span class="topic">Improving defences:</span> Updating filters and detections based on case findings.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-phishing-unfolding">
+        <div class="room-title">
+          <h3>Phishing Unfolding</h3>
+          <span class="room-pill">Narrative case</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Follow a phishing incident as it unfolds in real time and practice decision‑making.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Real‑time response:</span> Handling events as they arrive, not just after the fact.</li>
+          <li><span class="keyword">Decision point:</span> Moment where analysts must choose between actions.</li>
+          <li><span class="keyword">Playbook deviation:</span> Knowing when it’s appropriate to adapt standard steps.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Time pressure:</span> Balancing speed and thoroughness during active incidents.</li>
+          <li><span class="topic">Team coordination:</span> Communicating status and decisions to leads and IR.</li>
+          <li><span class="topic">Post‑incident learning:</span> Capturing what worked and what didn’t.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 6 -->
+    <section class="module" id="module-6">
+      <div class="module-header">Module 6</div>
+      <h2>Network Traffic Analysis</h2>
+      <p class="tagline">Use Wireshark and NetworkMiner to understand and investigate network traffic.</p>
+
+      <div class="room" id="room-network-traffic-basics">
+        <div class="room-title">
+          <h3>Network Traffic Basics</h3>
+          <span class="room-pill">Packets 101</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn how packets, flows, and protocols appear “on the wire.”</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Packet:</span> Unit of data transmitted over a network.</li>
+          <li><span class="keyword">Flow:</span> Series of packets between two endpoints.</li>
+          <li><span class="keyword">Port:</span> Logical endpoint for a specific service.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Protocol structure:</span> How Ethernet, IP, TCP/UDP, and application layers stack.</li>
+          <li><span class="topic">Normal vs abnormal:</span> Recognising typical vs suspicious traffic patterns.</li>
+          <li><span class="topic">Capture basics:</span> Considerations when sniffing traffic in a lab.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-wireshark-basics">
+        <div class="room-title">
+          <h3>Wireshark: The Basics</h3>
+          <span class="room-pill">GUI packet capture</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Capture and inspect traffic with Wireshark using basic filters.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Capture filter:</span> Filter applied while capturing packets.</li>
+          <li><span class="keyword">Display filter:</span> Filter applied to show specific packets from a capture.</li>
+          <li><span class="keyword">Stream:</span> Reconstructed conversation between two hosts.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Capturing:</span> Selecting interfaces and starting/stopping captures safely.</li>
+          <li><span class="topic">Filtering:</span> Using display filters (e.g., http, tcp.port==443) to focus analysis.</li>
+          <li><span class="topic">Packet inspection:</span> Looking at headers and payload to understand activity.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-wireshark-packet-ops">
+        <div class="room-title">
+          <h3>Wireshark: Packet Operations</h3>
+          <span class="room-pill">Deeper analysis</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn advanced viewing, following streams, and extracting objects with Wireshark.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Follow TCP stream:</span> Feature that shows entire conversations as one sequence.</li>
+          <li><span class="keyword">Reassembly:</span> Combining segments into full application data.</li>
+          <li><span class="keyword">Object export:</span> Extracting files or HTTP objects from captures.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Flow‑centric view:</span> Following conversations instead of single packets.</li>
+          <li><span class="topic">Artefact extraction:</span> Pulling files or payloads to analyse elsewhere.</li>
+          <li><span class="topic">Investigation shortcuts:</span> Using Wireshark features to quickly pivot in an incident.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-wireshark-traffic-analysis">
+        <div class="room-title">
+          <h3>Wireshark: Traffic Analysis</h3>
+          <span class="room-pill">Threat hunting in pcaps</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Identify suspicious patterns and basic attacks in captured network traffic.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Beaconing:</span> Regular outbound connections to command‑and‑control (C2).</li>
+          <li><span class="keyword">Scan pattern:</span> Sequential or random probing of many ports/hosts.</li>
+          <li><span class="keyword">Exfiltration:</span> Unauthorised transfer of data out of the network.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Signatures in traffic:</span> Recognising scanning, brute force, and simple malware behaviour.</li>
+          <li><span class="topic">Context:</span> Combining Wireshark views with knowledge of normal traffic.</li>
+          <li><span class="topic">Reporting:</span> Summarising network findings for IR or engineering teams.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-networkminer">
+        <div class="room-title">
+          <h3>NetworkMiner</h3>
+          <span class="room-pill">Artefact extraction</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use NetworkMiner to reconstruct hosts, files, and sessions from packet captures.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Host view:</span> NetworkMiner’s per‑host summary (IPs, hostnames, OS hints).</li>
+          <li><span class="keyword">File carving:</span> Extracting transferred files from network captures.</li>
+          <li><span class="keyword">Credential artefact:</span> Username/password or tokens observed in traffic.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">High‑level summaries:</span> Quickly seeing who talked to whom and what was exchanged.</li>
+          <li><span class="topic">Evidence gathering:</span> Exporting files and metadata for deeper analysis.</li>
+          <li><span class="topic">Complementing Wireshark:</span> Using both tools during network‑centric incidents.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 7 -->
+    <section class="module" id="module-7">
+      <div class="module-header">Module 7</div>
+      <h2>Network Security Monitoring</h2>
+      <p class="tagline">Detect discovery, exfiltration, MITM, and other network‑borne threats.</p>
+
+      <div class="room" id="room-nsm-essentials">
+        <div class="room-title">
+          <h3>Network Security Essentials</h3>
+          <span class="room-pill">NSM basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn core concepts and data sources for network security monitoring (NSM).</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">NSM:</span> Network Security Monitoring – continuous collection and analysis of network security data.</li>
+          <li><span class="keyword">Flow records:</span> Summaries of network connections (e.g., NetFlow).</li>
+          <li><span class="keyword">Full packet capture:</span> Recording entire packets for deep analysis.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Data types:</span> Flows, packets, and IDS alerts as NSM building blocks.</li>
+          <li><span class="topic">Visibility design:</span> Where to place sensors and what to collect.</li>
+          <li><span class="topic">SOC use:</span> Using NSM data for triage, hunting, and forensics.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-network-discovery-detection">
+        <div class="room-title">
+          <h3>Network Discovery Detection</h3>
+          <span class="room-pill">Finding scans</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect reconnaissance and discovery activity on the network.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Horizontal scan:</span> Many hosts, same port.</li>
+          <li><span class="keyword">Vertical scan:</span> One host, many ports.</li>
+          <li><span class="keyword">Service discovery:</span> Probing to learn which services/versions are running.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Patterns in logs:</span> Recognising scanning and enumeration in NSM data.</li>
+          <li><span class="topic">Rule logic:</span> IDS/SIEM rules to flag likely discovery behaviour.</li>
+          <li><span class="topic">Context:</span> Differentiating legitimate scanning (IT tools) from malicious.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-data-exfil-detection">
+        <div class="room-title">
+          <h3>Data Exfiltration Detection</h3>
+          <span class="room-pill">Stopping data theft</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect attempts to steal data over the network.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Exfil channel:</span> Path attackers use to move data out (HTTP, DNS, cloud storage).</li>
+          <li><span class="keyword">Volume anomaly:</span> Abnormally large transfers from a host or user.</li>
+          <li><span class="keyword">Tunnelling:</span> Hiding data inside another protocol (e.g., DNS).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Baselining:</span> Understanding normal data transfer patterns.</li>
+          <li><span class="topic">Alert logic:</span> Rules for large/unusual transfers or suspicious destinations.</li>
+          <li><span class="topic">Corroboration:</span> Combining NSM with host logs to confirm exfil.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-mitm-detection">
+        <div class="room-title">
+          <h3>Man-in-the-Middle Detection</h3>
+          <span class="room-pill">MITM</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect on‑path attacks such as ARP spoofing or rogue access points.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">MITM:</span> Man‑in‑the‑middle – attacker intercepts/modifies traffic between two parties.</li>
+          <li><span class="keyword">ARP spoofing:</span> Faking ARP replies to intercept LAN traffic.</li>
+          <li><span class="keyword">Certificate anomaly:</span> Unexpected or untrusted TLS certificates.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Network signs:</span> Duplicated IPs, unusual ARP patterns, or strange gateways.</li>
+          <li><span class="topic">TLS clues:</span> Certificate mismatches and untrusted issuers.</li>
+          <li><span class="topic">Alerting:</span> NSM/IDS rules for MITM patterns.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-ids-fundamentals">
+        <div class="room-title">
+          <h3>IDS Fundamentals</h3>
+          <span class="room-pill">Intrusion detection</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn basics of Intrusion Detection Systems and their alerts.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">IDS:</span> Intrusion Detection System – monitors for suspicious activity.</li>
+          <li><span class="keyword">Signature:</span> Pattern that matches known malicious traffic.</li>
+          <li><span class="keyword">Rule tuning:</span> Adjusting signatures to reduce false positives.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">IDS vs IPS:</span> Detection only vs detection plus blocking.</li>
+          <li><span class="topic">Alert fields:</span> Understanding IDS alert metadata (SID, priority, classification).</li>
+          <li><span class="topic">SOC integration:</span> Feeding IDS alerts into SIEM for correlation.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-snort">
+        <div class="room-title">
+          <h3>Snort</h3>
+          <span class="room-pill">Rule-based IDS</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use Snort rules to detect suspicious traffic in lab scenarios.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Snort rule:</span> Signature format defining what traffic to alert on.</li>
+          <li><span class="keyword">Rule header:</span> Part of a rule specifying action, protocol, IPs, and ports.</li>
+          <li><span class="keyword">Rule options:</span> Conditions like content matches and byte tests.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Writing rules:</span> Creating simple Snort rules for common threats.</li>
+          <li><span class="topic">Testing rules:</span> Generating traffic to validate alerts.</li>
+          <li><span class="topic">Avoiding noise:</span> Making signatures specific enough to be useful.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 8 -->
+    <section class="module" id="module-8">
+      <div class="module-header">Module 8</div>
+      <h2>Web Security Monitoring</h2>
+      <p class="tagline">Detect web attacks, web shells, and web DDoS from logs and traffic.</p>
+
+      <div class="room" id="room-web-sec-essentials">
+        <div class="room-title">
+          <h3>Web Security Essentials</h3>
+          <span class="room-pill">Web logs</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand key fields in web server logs and normal traffic patterns.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Request line:</span> Method, path, and protocol (e.g., GET /index.html HTTP/1.1).</li>
+          <li><span class="keyword">Status code:</span> HTTP response code (200, 404, 500, etc.).</li>
+          <li><span class="keyword">User‑Agent:</span> String identifying the client software.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Normal patterns:</span> Typical request rates, methods, and status distributions.</li>
+          <li><span class="topic">Context fields:</span> IP, referrer, cookies, and other helpful attributes.</li>
+          <li><span class="topic">Baseline for detection:</span> Why understanding “normal” is critical to spotting attacks.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-detecting-web-attacks">
+        <div class="room-title">
+          <h3>Detecting Web Attacks</h3>
+          <span class="room-pill">Web attack patterns</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Identify common attack signatures in web logs (e.g., SQLi, XSS, path traversal).</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">SQL injection:</span> Injecting SQL into parameters to manipulate queries.</li>
+          <li><span class="keyword">XSS:</span> Injecting JavaScript into web pages to run in victims’ browsers.</li>
+          <li><span class="keyword">Path traversal:</span> Using ../../ to access files outside the intended directory.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Suspicious payloads:</span> Recognising typical attack strings in URLs and parameters.</li>
+          <li><span class="topic">Response patterns:</span> Error codes and anomalies that hint at exploitation attempts.</li>
+          <li><span class="topic">Rule building:</span> Creating SIEM/IDS rules for these patterns.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-detecting-web-shells">
+        <div class="room-title">
+          <h3>Detecting Web Shells</h3>
+          <span class="room-pill">Web shells</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect signs that attackers have uploaded or are using web shells on servers.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Web shell:</span> Script uploaded to a web server that executes commands.</li>
+          <li><span class="keyword">Command parameter:</span> URL or POST parameter passed directly to system commands.</li>
+          <li><span class="keyword">Anomalous paths:</span> Unusual directories or filenames (e.g., /uploads/.php).</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Log clues:</span> Requests to suspicious scripts with command‑like parameters.</li>
+          <li><span class="topic">EDR correlation:</span> Server processes executing unexpected commands.</li>
+          <li><span class="topic">Containment:</span> Isolating affected hosts and removing shells.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-detecting-web-ddos">
+        <div class="room-title">
+          <h3>Detecting Web DDoS</h3>
+          <span class="room-pill">Web DDoS</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Spot denial‑of‑service attacks in web logs and traffic patterns.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">DDoS:</span> Distributed Denial of Service – many systems overwhelming a target.</li>
+          <li><span class="keyword">Burst traffic:</span> Sudden spikes in requests or bandwidth.</li>
+          <li><span class="keyword">Rate limiting:</span> Controlling how many requests a client can make in a time period.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Traffic anomalies:</span> Identifying volumetric and application‑layer DDoS patterns.</li>
+          <li><span class="topic">Source diversity:</span> Many IPs vs few IPs, botnet behaviour.</li>
+          <li><span class="topic">Mitigation:</span> Coordinating with infrastructure and upstream providers.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 9 -->
+    <section class="module" id="module-9">
+      <div class="module-header">Module 9</div>
+      <h2>Windows Security Monitoring</h2>
+      <p class="tagline">Use Windows logs to detect malicious activity on hosts.</p>
+
+      <div class="room" id="room-windows-logging-soc">
+        <div class="room-title">
+          <h3>Windows Logging for SOC</h3>
+          <span class="room-pill">Windows log basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn which Windows logs and Event IDs matter most for SOC work.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Event ID:</span> Numeric identifier for a specific type of Windows event.</li>
+          <li><span class="keyword">Security log:</span> Event log containing authentication and authorisation events.</li>
+          <li><span class="keyword">Sysmon (high level):</span> Microsoft tool providing enhanced system logging.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Key logs:</span> Security, System, Application, and Sysmon channels.</li>
+          <li><span class="topic">Important events:</span> Logon/logoff, process creation, privilege changes, and policy changes.</li>
+          <li><span class="topic">Forwarding:</span> Sending logs to SIEM at the right detail level.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-windows-threat-1">
+        <div class="room-title">
+          <h3>Windows Threat Detection 1</h3>
+          <span class="room-pill">Local attacks</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect basic malicious behaviour such as suspicious logons and process activity.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Brute force:</span> Repeated failed login attempts.</li>
+          <li><span class="keyword">Privilege escalation:</span> Gaining higher permissions via exploits or misconfigurations.</li>
+          <li><span class="keyword">Process tree:</span> Parent/child process relationships.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Suspicious logons:</span> Failed followed by successful logons, unusual times or sources.</li>
+          <li><span class="topic">Process anomalies:</span> Unexpected parent/child combinations and script interpreters running in odd contexts.</li>
+          <li><span class="topic">Correlation:</span> Combining logon and process events in SIEM searches.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-windows-threat-2">
+        <div class="room-title">
+          <h3>Windows Threat Detection 2</h3>
+          <span class="room-pill">Lateral movement</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect lateral movement and remote execution techniques in Windows environments.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">RDP:</span> Remote Desktop Protocol – remote GUI access to Windows.</li>
+          <li><span class="keyword">WMI:</span> Windows Management Instrumentation – used for remote management.</li>
+          <li><span class="keyword">PsExec (concept):</span> Tool/protocol for remote command execution.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Remote logons:</span> Recognising RDP, SMB, and remote tool usage.</li>
+          <li><span class="topic">Execution artefacts:</span> Events that show remote commands or services being created.</li>
+          <li><span class="topic">Asset context:</span> Which hosts/users should never initiate such activity.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-windows-threat-3">
+        <div class="room-title">
+          <h3>Windows Threat Detection 3</h3>
+          <span class="room-pill">Advanced behaviours</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect more advanced behaviours like persistence mechanisms and credential dumping.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Persistence:</span> Techniques attackers use to maintain access after reboot.</li>
+          <li><span class="keyword">Credential dumping:</span> Extracting credentials from memory or disk.</li>
+          <li><span class="keyword">Registry autorun:</span> Registry keys used to start programmes automatically.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Persistence indicators:</span> New services, scheduled tasks, and autorun entries.</li>
+          <li><span class="topic">Credential artefacts:</span> Events and telemetry that hint at tools like Mimikatz.</li>
+          <li><span class="topic">Hunting queries:</span> SIEM searches to proactively find these behaviours.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 10 -->
+    <section class="module" id="module-10">
+      <div class="module-header">Module 10</div>
+      <h2>Linux Security Monitoring</h2>
+      <p class="tagline">Use Linux logs and tools to detect malicious activity.</p>
+
+      <div class="room" id="room-linux-logging-soc">
+        <div class="room-title">
+          <h3>Linux Logging for SOC</h3>
+          <span class="room-pill">Linux log basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn key Linux log files and events important for SOC analysts.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">/var/log/auth.log (or secure):</span> Authentication and authorisation events.</li>
+          <li><span class="keyword">Syslog:</span> General‑purpose system logging mechanism.</li>
+          <li><span class="keyword">Auditd (high level):</span> Linux auditing system for detailed activity logs.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Where to look:</span> Common Linux log locations and rotation patterns.</li>
+          <li><span class="topic">SSH events:</span> Successful and failed logins and key versus password auth.</li>
+          <li><span class="topic">Forwarding:</span> Sending Linux logs to the SIEM in a structured way.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-linux-threat-1">
+        <div class="room-title">
+          <h3>Linux Threat Detection 1</h3>
+          <span class="room-pill">Auth & sudo</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect suspicious authentication and sudo usage on Linux systems.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">sudo:</span> Command to run programmes with elevated privileges.</li>
+          <li><span class="keyword">Failed login:</span> Unsuccessful authentication attempts.</li>
+          <li><span class="keyword">Brute force:</span> Rapid repeated login attempts across accounts.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Login anomalies:</span> Repeated failures, logins from odd IPs, or root logins over SSH.</li>
+          <li><span class="topic">Privilege use:</span> Unusual sudo commands or users suddenly using sudo.</li>
+          <li><span class="topic">Hunting queries:</span> SIEM searches for brute force and misuse of sudo.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-linux-threat-2">
+        <div class="room-title">
+          <h3>Linux Threat Detection 2</h3>
+          <span class="room-pill">Processes & services</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect suspicious processes, services, and persistence mechanisms on Linux.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Daemon:</span> Background service process.</li>
+          <li><span class="keyword">Cron job:</span> Scheduled task in Linux.</li>
+          <li><span class="keyword">Binary replacement:</span> Malicious replacement of system binaries.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Process anomalies:</span> Unexpected network‑facing processes or shell children.</li>
+          <li><span class="topic">Service changes:</span> New or modified services and unusual cron entries.</li>
+          <li><span class="topic">Rootkits (high level):</span> Signs that logs or process listings may be tampered with.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-linux-threat-3">
+        <div class="room-title">
+          <h3>Linux Threat Detection 3</h3>
+          <span class="room-pill">Network & advanced</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Detect network‑centric and more advanced attacker behaviours on Linux hosts.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Reverse shell:</span> Compromised host connecting back to attacker.</li>
+          <li><span class="keyword">Port knocking:</span> Stealth method to open ports after specific connection patterns.</li>
+          <li><span class="keyword">Tunnelling:</span> Forwarding traffic through SSH or other channels.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Connection patterns:</span> Odd outbound connections or ports in use.</li>
+          <li><span class="topic">SSH misuse:</span> Unexpected port forwards or persistent tunnels.</li>
+          <li><span class="topic">Cross‑data correlation:</span> Combining host logs with NSM and EDR data.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 11 -->
+    <section class="module" id="module-11">
+      <div class="module-header">Module 11</div>
+      <h2>Malware Concepts for SOC</h2>
+      <p class="tagline">Understand malware types, analysis basics, and “living off the land” attacks.</p>
+
+      <div class="room" id="room-malware-classification">
+        <div class="room-title">
+          <h3>Malware Classification</h3>
+          <span class="room-pill">Types of malware</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn major malware categories and what they aim to do.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Trojan:</span> Malicious programme disguised as legitimate software.</li>
+          <li><span class="keyword">Ransomware:</span> Malware that encrypts data for payment.</li>
+          <li><span class="keyword">Backdoor:</span> Mechanism that allows attackers persistent access.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Families & behaviours:</span> Relating malware families to their typical goals.</li>
+          <li><span class="topic">SOC perspective:</span> What telemetry each malware type tends to produce.</li>
+          <li><span class="topic">Classification value:</span> Helping prioritise response and communications.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-intro-malware-analysis">
+        <div class="room-title">
+          <h3>Intro to Malware Analysis</h3>
+          <span class="room-pill">Analysis basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Understand high‑level static and dynamic malware analysis workflows for SOC.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Static analysis:</span> Studying files without executing them.</li>
+          <li><span class="keyword">Dynamic analysis:</span> Observing behaviour while running in a sandbox.</li>
+          <li><span class="keyword">Indicator extraction:</span> Pulling hashes, domains, and strings from samples.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Scope for SOC:</span> Enough analysis to support triage and blocking decisions.</li>
+          <li><span class="topic">Safety:</span> Lab isolation, snapshots, and no direct internet connectivity.</li>
+          <li><span class="topic">Handoffs:</span> When to escalate samples to specialised reverse engineers.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-living-off-the-land">
+        <div class="room-title">
+          <h3>Living Off the Land Attacks</h3>
+          <span class="room-pill">LOLBins</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Recognise attacks that use built‑in tools instead of custom malware.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">LOLBins:</span> Legitimate binaries abused by attackers (e.g., PowerShell, certutil).</li>
+          <li><span class="keyword">Fileless malware:</span> Malicious activity primarily in memory or scripts.</li>
+          <li><span class="keyword">Behavioural detection:</span> Focus on actions, not file signatures.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Tool misuse:</span> Recognising unusual use of admin tools and scripts.</li>
+          <li><span class="topic">Logging requirements:</span> Ensuring script and command usage is logged.</li>
+          <li><span class="topic">Detection strategy:</span> ATT&CK‑aligned behavioural detections for LOLBins.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-shadow-trace">
+        <div class="room-title">
+          <h3>Shadow Trace</h3>
+          <span class="room-pill">Malware case lab</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Work a guided malware‑related SOC investigation using the concepts from this module.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Case artefacts:</span> Logs, pcaps, EDR entries, and samples.</li>
+          <li><span class="keyword">Kill chain mapping:</span> Positioning malware activity in a framework.</li>
+          <li><span class="keyword">Eviction plan:</span> Strategy for removing malware and closing gaps.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Evidence correlation:</span> Connecting host, network, and file data.</li>
+          <li><span class="topic">Narrative building:</span> Reconstructing attacker actions.</li>
+          <li><span class="topic">Lessons learned:</span> Updating detections and controls after the case.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 12 -->
+    <section class="module" id="module-12">
+      <div class="module-header">Module 12</div>
+      <h2>Threat Analysis Tools</h2>
+      <p class="tagline">Use threat intelligence and indicator lookups to support SOC investigations.</p>
+
+      <div class="room" id="room-intro-cti">
+        <div class="room-title">
+          <h3>Intro to Cyber Threat Intel</h3>
+          <span class="room-pill">CTI basics</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Learn what cyber threat intelligence is and how SOC analysts consume it.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">CTI:</span> Cyber Threat Intelligence – contextual information about threats.</li>
+          <li><span class="keyword">Tactical intel:</span> IOCs used directly in detections.</li>
+          <li><span class="keyword">Strategic intel:</span> High‑level threat trends for decision makers.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">CTI use cases:</span> Enrichment, detection tuning, and hunting ideas.</li>
+          <li><span class="topic">Sources:</span> Feeds, reports, information‑sharing groups, and internal intel.</li>
+          <li><span class="topic">Quality factors:</span> Timeliness, relevance, and accuracy.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-file-hash-intel">
+        <div class="room-title">
+          <h3>File and Hash Threat Intel</h3>
+          <span class="room-pill">File lookups</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Use hashes and file metadata to query threat intel sources.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Hash:</span> Fixed‑length fingerprint of a file (MD5, SHA‑1/256).</li>
+          <li><span class="keyword">Reputation:</span> Known good/bad/unknown status for a hash.</li>
+          <li><span class="keyword">Multiscanner:</span> Service aggregating results from many AV engines.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Lookups:</span> Checking hashes in VT‑like services and private feeds.</li>
+          <li><span class="topic">Limitations:</span> New or targeted malware may not be known yet.</li>
+          <li><span class="topic">Enrichment use:</span> Combining hash intel with telemetry for decisions.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-ip-domain-intel">
+        <div class="room-title">
+          <h3>IP and Domain Threat Intel</h3>
+          <span class="room-pill">Network lookups</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Look up IPs and domains to understand their risk and context.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">WHOIS:</span> Registration information for domains/IPs.</li>
+          <li><span class="keyword">Passive DNS:</span> Historical records of which IPs a domain has pointed to.</li>
+          <li><span class="keyword">Sinkhole:</span> Infrastructure used by defenders to capture malicious traffic.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Reputation checks:</span> Determining if indicators are associated with known campaigns.</li>
+          <li><span class="topic">Context:</span> Hosting providers, geolocation, and history.</li>
+          <li><span class="topic">Blocking decisions:</span> Feeding intel into firewalls and proxies.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-invite-only">
+        <div class="room-title">
+          <h3>Invite Only</h3>
+          <span class="room-pill">CTI case lab</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Solve a lab scenario using CTI lookups and enrichment to support SOC decisions.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Campaign:</span> Cluster of related malicious activity over time.</li>
+          <li><span class="keyword">Attribution (high level):</span> Linking activity to a specific actor or group.</li>
+          <li><span class="keyword">Case context:</span> Incident details that CTI helps clarify.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Combining sources:</span> Using multiple CTI tools for a fuller picture.</li>
+          <li><span class="topic">Analyst judgement:</span> Deciding how much weight to give intel results.</li>
+          <li><span class="topic">Reporting:</span> Communicating CTI‑informed assessments in SOC notes.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 13 -->
+    <section class="module" id="module-13">
+      <div class="module-header">Module 13</div>
+      <h2>SIEM Triage for SOC</h2>
+      <p class="tagline">Put SIEM, Splunk, and Elastic skills together for end-to-end alert triage.</p>
+
+      <div class="room" id="room-log-analysis-siem">
+        <div class="room-title">
+          <h3>Log Analysis with SIEM</h3>
+          <span class="room-pill">SIEM search practice</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Practice building SIEM searches to answer investigation questions from logs alone.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Search query:</span> SIEM language statement that retrieves and aggregates events.</li>
+          <li><span class="keyword">Pivot:</span> Switching focus from one indicator to another.</li>
+          <li><span class="keyword">Drill‑down:</span> Moving from summary stats to raw events.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Question‑driven searches:</span> Designing queries around what you need to know.</li>
+          <li><span class="topic">Iterative refinement:</span> Narrowing or expanding filters based on results.</li>
+          <li><span class="topic">Reusable searches:</span> Saving useful queries for future triage.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-alert-triage-splunk">
+        <div class="room-title">
+          <h3>Alert Triage With Splunk</h3>
+          <span class="room-pill">Splunk triage lab</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Handle alerts inside Splunk, using SPL to gather context and classify them.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Notable event:</span> Splunk ES object representing a correlated alert.</li>
+          <li><span class="keyword">Drill‑down search:</span> Linked SPL query that expands on an alert.</li>
+          <li><span class="keyword">Investigation timeline:</span> Splunk view that tracks related events over time.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Workflow in Splunk:</span> From alert → drill‑down searches → disposition.</li>
+          <li><span class="topic">Context use:</span> Bringing in asset and user data during triage.</li>
+          <li><span class="topic">Documentation:</span> Recording SPL used and key findings in notes.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-alert-triage-elastic">
+        <div class="room-title">
+          <h3>Alert Triage With Elastic</h3>
+          <span class="room-pill">Elastic triage lab</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Handle alerts inside Elastic Security using its detection, timeline, and case features.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Detection alert:</span> Elastic event generated by a rule match.</li>
+          <li><span class="keyword">Timeline (Elastic):</span> Investigation canvas showing sequences of events.</li>
+          <li><span class="keyword">Case:</span> Grouping of alerts and artefacts for one investigation.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Elastic workflow:</span> From alert details to timeline exploration to case creation.</li>
+          <li><span class="topic">Pivoting in Elastic:</span> Using filters and KQL/Lucene to explore context.</li>
+          <li><span class="topic">Outcome tracking:</span> Documenting triage decisions inside Elastic.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-itsybitsy">
+        <div class="room-title">
+          <h3>ItsyBitsy</h3>
+          <span class="room-pill">Mini triage scenario</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Solve a focused triage challenge using both SIEM queries and your earlier module skills.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Scenario:</span> Small, self‑contained incident used for practice.</li>
+          <li><span class="keyword">Hypothesis:</span> Working theory about what the alert represents.</li>
+          <li><span class="keyword">Validation:</span> Confirming or disproving your hypothesis with data.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Structured thinking:</span> Forming and testing hypotheses during triage.</li>
+          <li><span class="topic">Tool synergy:</span> Combining host, network, and SIEM perspectives.</li>
+          <li><span class="topic">Speed vs rigour:</span> Practising quick but reliable triage.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-benign">
+        <div class="room-title">
+          <h3>Benign</h3>
+          <span class="room-pill">False-positive practice</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Work through alerts that look suspicious but turn out to be benign, improving your judgement.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Benign true positive:</span> Correct detection of behaviour that is allowed (e.g., admin scans).</li>
+          <li><span class="keyword">False positive:</span> Alert raised for non‑malicious activity due to noisy rules.</li>
+          <li><span class="keyword">Tuning:</span> Adjusting detections to reduce unwanted alerts.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Context importance:</span> Same pattern can be malicious or benign depending on who/where/when.</li>
+          <li><span class="topic">Closing rationale:</span> Clearly explaining why an alert is benign or false.</li>
+          <li><span class="topic">Detection improvement:</span> Using benign cases to refine rules and allowlists.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+    <!-- Module 14 -->
+    <section class="module" id="module-14">
+      <div class="module-header">Module 14</div>
+      <h2>SOC Level 1 Capstone Challenges</h2>
+      <p class="tagline">Apply everything you’ve learned to end-to-end SOC investigations.</p>
+
+      <div class="room" id="room-tempest">
+        <div class="room-title">
+          <h3>Tempest</h3>
+          <span class="room-pill">Capstone case 1</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Complete an end‑to‑end investigation of a realistic SOC incident using SIEM, EDR, and NSM data.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Case narrative:</span> Story that explains attacker actions and defender responses.</li>
+          <li><span class="keyword">Root cause analysis:</span> Identifying how the incident began.</li>
+          <li><span class="keyword">Lessons learned:</span> Improvements arising from the case.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Multi‑source correlation:</span> Combining web, host, and network evidence.</li>
+          <li><span class="topic">Structured workflow:</span> Planning and executing an investigation from first alert to closure.</li>
+          <li><span class="topic">Reporting:</span> Writing a clear case summary and recommendations.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-boogeyman-1">
+        <div class="room-title">
+          <h3>Boogeyman 1</h3>
+          <span class="room-pill">Capstone series</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Begin a multi‑part investigation into a complex adversary scenario.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Campaign view:</span> Seeing several related incidents as one adversary campaign.</li>
+          <li><span class="keyword">Stage mapping:</span> Placing each action in kill chain/ATT&CK context.</li>
+          <li><span class="keyword">Evidence gap:</span> Missing data that needs to be filled with new collection.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Initial foothold:</span> Identifying how Boogeyman first enters the environment.</li>
+          <li><span class="topic">Early signals:</span> Recognising subtle early‑stage indicators.</li>
+          <li><span class="topic">Planning ahead:</span> Preparing for likely escalation paths.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-boogeyman-2">
+        <div class="room-title">
+          <h3>Boogeyman 2</h3>
+          <span class="room-pill">Capstone series</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Continue the Boogeyman case, focusing on lateral movement and privilege escalation.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Path analysis:</span> Tracing attacker movement between systems.</li>
+          <li><span class="keyword">Privilege path:</span> Sequence of permission gains.</li>
+          <li><span class="keyword">Containment options:</span> Different ways to limit attacker reach mid‑incident.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Movement detection:</span> Identifying lateral movement in logs and telemetry.</li>
+          <li><span class="topic">Privilege mapping:</span> Seeing how access expands over time.</li>
+          <li><span class="topic">Interim actions:</span> Deciding what can be done before full eviction.</li>
+        </ul>
+      </div>
+
+      <div class="room" id="room-boogeyman-3">
+        <div class="room-title">
+          <h3>Boogeyman 3</h3>
+          <span class="room-pill">Capstone series</span>
+        </div>
+        <p><span class="section-label">Room goal:</span> Conclude the Boogeyman series with eviction, recovery, and improvements.</p>
+
+        <p class="section-label">Keywords to know</p>
+        <ul>
+          <li><span class="keyword">Eviction plan:</span> Coordinated actions to remove all known attacker access.</li>
+          <li><span class="keyword">Recovery:</span> Restoring normal operations safely.</li>
+          <li><span class="keyword">Playbook update:</span> Improving standard procedures based on the case.</li>
+        </ul>
+
+        <p class="section-label">Key ideas from the room</p>
+        <ul>
+          <li><span class="topic">Coordinated eviction:</span> Ending the campaign with minimal residual risk.</li>
+          <li><span class="topic">Validation:</span> Confirming attacker activity has ceased.</li>
+          <li><span class="topic">Institutional learning:</span> Feeding all findings into detections, controls, and training.</li>
+        </ul>
+      </div>
+
+      <div class="top-link"><a href="#top">Back to top</a></div>
+    </section>
+
+  </main>
+</body>
+</html>
